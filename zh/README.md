@@ -1,5 +1,11 @@
 # Mandarin reading alternatives
 
+## HSK 2026 core dictionary coverage
+
+`zh_dict.json` includes every word in the 2026 HSK decks, so built-in decks can use the core dictionary without enabling the larger optional dictionary. Entries added for these decks were sourced from the bundled CC-CEDICT-derived `zh_cc_cedict_array.json`; selected traditional-spelling aliases retain the corresponding simplified entry. Run `python3 zh/test_hsk_2026_core.py` from the repository root to check coverage and required fields.
+
+## Alternative readings
+
 `zh_mandarin_alternatives.json` is a small, manually curated supplement to `zh_dict.json`, not a complete pronunciation dictionary. It covers selected common polyphonic characters and words. The existing dictionary remains authoritative for the first displayed reading: neither its `pinyin_num` nor its `pinyin` is changed by this supplement.
 
 The JSON is an object keyed by the exact simplified spelling used in `zh_dict.json`. Each value is a nonempty array of additional readings, in suggested display order. Each reading has three strings:

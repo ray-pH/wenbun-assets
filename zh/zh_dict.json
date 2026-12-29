@@ -66538,5 +66538,3275 @@
     "pinyin_num": "zhuo2 yan3 yu2",
     "pinyin": "zhuó yǎn yú",
     "jyutping": "zoek6 ngaan5 jyu1"
+  },
+  "没事": {
+    "meaning": "it's not important",
+    "pinyin_num": "mei2 shi4",
+    "pinyin": "méi shì",
+    "jyutping": "mut6 si6"
+  },
+  "哪个": {
+    "meaning": "which",
+    "pinyin_num": "na3 ge5",
+    "pinyin": "nǎ ge",
+    "jyutping": "naa5 go3"
+  },
+  "那个": {
+    "meaning": "that one",
+    "pinyin_num": "na4 ge5",
+    "pinyin": "nà ge",
+    "jyutping": "naa5 go3"
+  },
+  "你好": {
+    "meaning": "hello; hi",
+    "pinyin_num": "ni3 hao3",
+    "pinyin": "nǐ hǎo",
+    "jyutping": "nei5 hou2"
+  },
+  "有点儿": {
+    "meaning": "slightly",
+    "pinyin_num": "you3 dian3 r5",
+    "pinyin": "yǒu diǎn r",
+    "jyutping": "jau5 dim2 ngai4"
+  },
+  "有些": {
+    "meaning": "some",
+    "pinyin_num": "you3 xie1",
+    "pinyin": "yǒu xiē",
+    "jyutping": "jau5 se1"
+  },
+  "这个": {
+    "meaning": "(pronoun) this",
+    "pinyin_num": "zhe4 ge5",
+    "pinyin": "zhè ge",
+    "jyutping": "ze5 go3"
+  },
+  "没意思": {
+    "meaning": "boring",
+    "pinyin_num": "mei2 yi4 si5",
+    "pinyin": "méi yì si",
+    "jyutping": "mut6 ji3 si1"
+  },
+  "面": {
+    "meaning": "face/ variant of 麵|面[mian4]/ flour",
+    "pinyin_num": "mian4",
+    "pinyin": "miàn",
+    "jyutping": "min6"
+  },
+  "有时": {
+    "meaning": "sometimes",
+    "pinyin_num": "you3 shi2",
+    "pinyin": "yǒu shí",
+    "jyutping": "jau5 si4"
+  },
+  "电子书": {
+    "meaning": "electronic book",
+    "pinyin_num": "dian4 zi3 shu1",
+    "pinyin": "diàn zǐ shū",
+    "jyutping": "din6 zi2 syu1"
+  },
+  "过节": {
+    "meaning": "to celebrate a festival",
+    "pinyin_num": "guo4 jie2",
+    "pinyin": "guò jié",
+    "jyutping": "gwo3 zit3"
+  },
+  "红绿灯": {
+    "meaning": "traffic light",
+    "pinyin_num": "hong2 lu:4 deng1",
+    "pinyin": "hóng lù: dēng",
+    "jyutping": "hung4 luk6 dang1"
+  },
+  "检票": {
+    "meaning": "to inspect a ticket",
+    "pinyin_num": "jian3 piao4",
+    "pinyin": "jiǎn piào",
+    "jyutping": "gim2 piu3"
+  },
+  "四季": {
+    "meaning": "four seasons, namely: spring 春[chun1], summer 夏[xia4], autumn 秋[qiu1] and winter 冬[dong1]",
+    "pinyin_num": "si4 ji4",
+    "pinyin": "sì jì",
+    "jyutping": "sei3 gwai3"
+  },
+  "小区": {
+    "meaning": "housing estate; community; neighborhood",
+    "pinyin_num": "xiao3 qu1",
+    "pinyin": "xiǎo qū",
+    "jyutping": "siu2 keoi1"
+  },
+  "查找": {
+    "meaning": "to search for",
+    "pinyin_num": "cha2 zhao3",
+    "pinyin": "chá zhǎo",
+    "jyutping": "caa4 zaau2"
+  },
+  "差点儿": {
+    "meaning": "erhua variant of 差點|差点[cha4 dian3]",
+    "pinyin_num": "cha4 dian3 r5",
+    "pinyin": "chà diǎn r",
+    "jyutping": "caa1 dim2 ngai4"
+  },
+  "车速": {
+    "meaning": "vehicle speed",
+    "pinyin_num": "che1 su4",
+    "pinyin": "chē sù",
+    "jyutping": "ce1 cuk1"
+  },
+  "车位": {
+    "meaning": "parking spot",
+    "pinyin_num": "che1 wei4",
+    "pinyin": "chē wèi",
+    "jyutping": "ce1 wai6"
+  },
+  "窗": {
+    "meaning": "old variant of 窗[chuang1]/ variant of 窗[chuang1]/ variant of 窗[chuang1]/ window/ variant of 窗[chuang1]",
+    "pinyin_num": "chuang1",
+    "pinyin": "chuāng",
+    "jyutping": "coeng1"
+  },
+  "袋子": {
+    "meaning": "bag",
+    "pinyin_num": "dai4 zi5",
+    "pinyin": "dài zi",
+    "jyutping": "doi6 zi2"
+  },
+  "登机": {
+    "meaning": "to board a plane",
+    "pinyin_num": "deng1 ji1",
+    "pinyin": "dēng jī",
+    "jyutping": "dang1 gei1"
+  },
+  "低价": {
+    "meaning": "low price",
+    "pinyin_num": "di1 jia4",
+    "pinyin": "dī jià",
+    "jyutping": "dai1 gaa3"
+  },
+  "动车": {
+    "meaning": "(PRC) (D- or C-class) high-speed train",
+    "pinyin_num": "dong4 che1",
+    "pinyin": "dòng chē",
+    "jyutping": "dung6 ce1"
+  },
+  "度假": {
+    "meaning": "to go on holidays",
+    "pinyin_num": "du4 jia4",
+    "pinyin": "dù jià",
+    "jyutping": "dou6 gaa2"
+  },
+  "感": {
+    "meaning": "to feel",
+    "pinyin_num": "gan3",
+    "pinyin": "gǎn",
+    "jyutping": "gam2"
+  },
+  "好笑": {
+    "meaning": "laughable; funny; ridiculous",
+    "pinyin_num": "hao3 xiao4",
+    "pinyin": "hǎo xiào",
+    "jyutping": "hou2 siu3"
+  },
+  "换乘": {
+    "meaning": "to change train (plane, bus etc)",
+    "pinyin_num": "huan4 cheng2",
+    "pinyin": "huàn chéng",
+    "jyutping": "wun6 sing4"
+  },
+  "健身房": {
+    "meaning": "gym",
+    "pinyin_num": "jian4 shen1 fang2",
+    "pinyin": "jiàn shēn fáng",
+    "jyutping": "gin6 san1 fong4"
+  },
+  "景区": {
+    "meaning": "scenic area",
+    "pinyin_num": "jing3 qu1",
+    "pinyin": "jǐng qū",
+    "jyutping": "ging2 keoi1"
+  },
+  "举例": {
+    "meaning": "to give an example",
+    "pinyin_num": "ju3 li4",
+    "pinyin": "jǔ lì",
+    "jyutping": "geoi2 lai6"
+  },
+  "聚餐": {
+    "meaning": "communal meal",
+    "pinyin_num": "ju4 can1",
+    "pinyin": "jù cān",
+    "jyutping": "zeoi6 caan1"
+  },
+  "剧院": {
+    "meaning": "theater",
+    "pinyin_num": "ju4 yuan4",
+    "pinyin": "jù yuàn",
+    "jyutping": "kek6 jyun2"
+  },
+  "烤": {
+    "meaning": "to roast; to grill; to broil; to bake; to toast (bread)",
+    "pinyin_num": "kao3",
+    "pinyin": "kǎo",
+    "jyutping": "haau1"
+  },
+  "零花钱": {
+    "meaning": "pocket money",
+    "pinyin_num": "ling2 hua1 qian2",
+    "pinyin": "líng huā qián",
+    "jyutping": "ling4 faa1 cin4"
+  },
+  "美景": {
+    "meaning": "beautiful scenery",
+    "pinyin_num": "mei3 jing3",
+    "pinyin": "měi jǐng",
+    "jyutping": "mei5 ging2"
+  },
+  "目的地": {
+    "meaning": "destination (location)",
+    "pinyin_num": "mu4 di4 di4",
+    "pinyin": "mù dì dì",
+    "jyutping": "muk6 dik1 dei6"
+  },
+  "入住": {
+    "meaning": "to check in (at a hotel etc)",
+    "pinyin_num": "ru4 zhu4",
+    "pinyin": "rù zhù",
+    "jyutping": "jap6 zyu6"
+  },
+  "扫码": {
+    "meaning": "to scan a QR code or barcode",
+    "pinyin_num": "sao3 ma3",
+    "pinyin": "sǎo mǎ",
+    "jyutping": "sou3 maa5"
+  },
+  "少见": {
+    "meaning": "rare; seldom seen",
+    "pinyin_num": "shao3 jian4",
+    "pinyin": "shǎo jiàn",
+    "jyutping": "siu2 gin3"
+  },
+  "少量": {
+    "meaning": "a smidgen",
+    "pinyin_num": "shao3 liang4",
+    "pinyin": "shǎo liàng",
+    "jyutping": "siu2 loeng4"
+  },
+  "身": {
+    "meaning": "body",
+    "pinyin_num": "shen1",
+    "pinyin": "shēn",
+    "jyutping": "san1"
+  },
+  "时间表": {
+    "meaning": "schedule",
+    "pinyin_num": "shi2 jian1 biao3",
+    "pinyin": "shí jiān biǎo",
+    "jyutping": "si4 gaan1 biu2"
+  },
+  "十字路口": {
+    "meaning": "crossroads",
+    "pinyin_num": "shi2 zi4 lu4 kou3",
+    "pinyin": "shí zì lù kǒu",
+    "jyutping": "sap6 zi6 lou6 hau2"
+  },
+  "使馆": {
+    "meaning": "consulate",
+    "pinyin_num": "shi3 guan3",
+    "pinyin": "shǐ guǎn",
+    "jyutping": "si2 gun2"
+  },
+  "售票员": {
+    "meaning": "ticket seller",
+    "pinyin_num": "shou4 piao4 yuan2",
+    "pinyin": "shòu piào yuán",
+    "jyutping": "sau6 piu3 jyun4"
+  },
+  "体温": {
+    "meaning": "(body) temperature",
+    "pinyin_num": "ti3 wen1",
+    "pinyin": "tǐ wēn",
+    "jyutping": "tai2 wan1"
+  },
+  "填写": {
+    "meaning": "to fill in a form",
+    "pinyin_num": "tian2 xie3",
+    "pinyin": "tián xiě",
+    "jyutping": "tin4 se2"
+  },
+  "桶": {
+    "meaning": "bucket",
+    "pinyin_num": "tong3",
+    "pinyin": "tǒng",
+    "jyutping": "tung2"
+  },
+  "头痛": {
+    "meaning": "to have a headache",
+    "pinyin_num": "tou2 tong4",
+    "pinyin": "tóu tòng",
+    "jyutping": "tau4 tung3"
+  },
+  "网购": {
+    "meaning": "Internet shopping",
+    "pinyin_num": "wang3 gou4",
+    "pinyin": "wǎng gòu",
+    "jyutping": "mong5 gau3"
+  },
+  "味": {
+    "meaning": "taste",
+    "pinyin_num": "wei4",
+    "pinyin": "wèi",
+    "jyutping": "mei6"
+  },
+  "细心": {
+    "meaning": "meticulous; careful; attentive",
+    "pinyin_num": "xi4 xin1",
+    "pinyin": "xì xīn",
+    "jyutping": "sai3 sam1"
+  },
+  "线上": {
+    "meaning": "online",
+    "pinyin_num": "xian4 shang4",
+    "pinyin": "xiàn shàng",
+    "jyutping": "sin3 soeng6"
+  },
+  "线下": {
+    "meaning": "offline",
+    "pinyin_num": "xian4 xia4",
+    "pinyin": "xiàn xià",
+    "jyutping": "sin3 haa6"
+  },
+  "夜晚": {
+    "meaning": "night",
+    "pinyin_num": "ye4 wan3",
+    "pinyin": "yè wǎn",
+    "jyutping": "je6 maan5"
+  },
+  "友情": {
+    "meaning": "friendly feelings",
+    "pinyin_num": "you3 qing2",
+    "pinyin": "yǒu qíng",
+    "jyutping": "jau5 cing4"
+  },
+  "纸巾": {
+    "meaning": "paper towel",
+    "pinyin_num": "zhi3 jin1",
+    "pinyin": "zhǐ jīn",
+    "jyutping": "zi2 gan1"
+  },
+  "转发": {
+    "meaning": "to transmit",
+    "pinyin_num": "zhuan3 fa1",
+    "pinyin": "zhuǎn fā",
+    "jyutping": "zyun2 faat3"
+  },
+  "自习": {
+    "meaning": "to study outside of class time (reviewing one's lessons)",
+    "pinyin_num": "zi4 xi2",
+    "pinyin": "zì xí",
+    "jyutping": "zi6 zaap6"
+  },
+  "哎呀": {
+    "meaning": "interjection of wonder, shock or admiration",
+    "pinyin_num": "ai1 ya1",
+    "pinyin": "āi yā",
+    "jyutping": "aai1 aa1"
+  },
+  "安全带": {
+    "meaning": "seat belt",
+    "pinyin_num": "an1 quan2 dai4",
+    "pinyin": "ān quán dài",
+    "jyutping": "on1 cyun4 daai3"
+  },
+  "保质期": {
+    "meaning": "shelf life",
+    "pinyin_num": "bao3 zhi4 qi1",
+    "pinyin": "bǎo zhì qī",
+    "jyutping": "bou2 zat1 kei4"
+  },
+  "便利店": {
+    "meaning": "convenience store",
+    "pinyin_num": "bian4 li4 dian4",
+    "pinyin": "biàn lì diàn",
+    "jyutping": "bin6 lei6 dim3"
+  },
+  "不符": {
+    "meaning": "inconsistent",
+    "pinyin_num": "bu4 fu2",
+    "pinyin": "bù fú",
+    "jyutping": "bat1 fu4"
+  },
+  "产": {
+    "meaning": "to give birth/ variant of 產|产[chan3]",
+    "pinyin_num": "chan3",
+    "pinyin": "chǎn",
+    "jyutping": "caan2"
+  },
+  "超速": {
+    "meaning": "to exceed the speed limit",
+    "pinyin_num": "chao1 su4",
+    "pinyin": "chāo sù",
+    "jyutping": "ciu1 cuk1"
+  },
+  "车祸": {
+    "meaning": "traffic accident; car crash",
+    "pinyin_num": "che1 huo4",
+    "pinyin": "chē huò",
+    "jyutping": "ce1 wo6"
+  },
+  "乘务员": {
+    "meaning": "attendant on an airplane, train, boat etc",
+    "pinyin_num": "cheng2 wu4 yuan2",
+    "pinyin": "chéng wù yuán",
+    "jyutping": "sing4 mou6 jyun4"
+  },
+  "橙子": {
+    "meaning": "orange",
+    "pinyin_num": "cheng2 zi5",
+    "pinyin": "chéng zi",
+    "jyutping": "caang2 zi2"
+  },
+  "池": {
+    "meaning": "pond",
+    "pinyin_num": "chi2",
+    "pinyin": "chí",
+    "jyutping": "ci4"
+  },
+  "充值": {
+    "meaning": "to recharge (money onto a card)",
+    "pinyin_num": "chong1 zhi2",
+    "pinyin": "chōng zhí",
+    "jyutping": "cung1 zik6"
+  },
+  "出自": {
+    "meaning": "to come from",
+    "pinyin_num": "chu1 zi4",
+    "pinyin": "chū zì",
+    "jyutping": "ceot1 zi6"
+  },
+  "存放": {
+    "meaning": "to deposit",
+    "pinyin_num": "cun2 fang4",
+    "pinyin": "cún fàng",
+    "jyutping": "cyun4 fong3"
+  },
+  "点赞": {
+    "meaning": "to like; to upvote (on social media)",
+    "pinyin_num": "dian3 zan4",
+    "pinyin": "diǎn zàn",
+    "jyutping": "dim2 zaan3"
+  },
+  "电商": {
+    "meaning": "e-commerce (abbr. for 電子商務|电子商务[dian4 zi3 shang1 wu4])",
+    "pinyin_num": "dian4 shang1",
+    "pinyin": "diàn shāng",
+    "jyutping": "din6 soeng1"
+  },
+  "丢失": {
+    "meaning": "to lose; to misplace",
+    "pinyin_num": "diu1 shi1",
+    "pinyin": "diū shī",
+    "jyutping": "diu1 sat1"
+  },
+  "豆浆": {
+    "meaning": "soy milk",
+    "pinyin_num": "dou4 jiang1",
+    "pinyin": "dòu jiāng",
+    "jyutping": "dau6 zoeng1"
+  },
+  "发音": {
+    "meaning": "to pronounce",
+    "pinyin_num": "fa1 yin1",
+    "pinyin": "fā yīn",
+    "jyutping": "faat3 jam1"
+  },
+  "非洲": {
+    "meaning": "Africa",
+    "pinyin_num": "Fei1 zhou1",
+    "pinyin": "Fēi zhōu",
+    "jyutping": "fei1 zau1"
+  },
+  "丰富多彩": {
+    "meaning": "richly colorful",
+    "pinyin_num": "feng1 fu4 duo1 cai3",
+    "pinyin": "fēng fù duō cǎi",
+    "jyutping": "fung1 fu3 do1 coi2"
+  },
+  "改天": {
+    "meaning": "another day",
+    "pinyin_num": "gai3 tian1",
+    "pinyin": "gǎi tiān",
+    "jyutping": "goi2 tin1"
+  },
+  "高效": {
+    "meaning": "efficient",
+    "pinyin_num": "gao1 xiao4",
+    "pinyin": "gāo xiào",
+    "jyutping": "gou1 haau6"
+  },
+  "各行各业": {
+    "meaning": "every trade; all professions; all walks of life",
+    "pinyin_num": "ge4 hang2 ge4 ye4",
+    "pinyin": "gè háng gè yè",
+    "jyutping": "gok3 hang4 gok3 jip6"
+  },
+  "贵姓": {
+    "meaning": "what is your surname?",
+    "pinyin_num": "gui4 xing4",
+    "pinyin": "guì xìng",
+    "jyutping": "gwai3 sing3"
+  },
+  "国画": {
+    "meaning": "traditional Chinese painting",
+    "pinyin_num": "guo2 hua4",
+    "pinyin": "guó huà",
+    "jyutping": "gwok3 waak6"
+  },
+  "汗水": {
+    "meaning": "sweat",
+    "pinyin_num": "han4 shui3",
+    "pinyin": "hàn shuǐ",
+    "jyutping": "hon6 seoi2"
+  },
+  "好评": {
+    "meaning": "favorable criticism",
+    "pinyin_num": "hao3 ping2",
+    "pinyin": "hǎo píng",
+    "jyutping": "hou2 ping4"
+  },
+  "河流": {
+    "meaning": "river",
+    "pinyin_num": "he2 liu2",
+    "pinyin": "hé liú",
+    "jyutping": "ho4 lau4"
+  },
+  "厚度": {
+    "meaning": "thickness",
+    "pinyin_num": "hou4 du4",
+    "pinyin": "hòu dù",
+    "jyutping": "hau5 dou6"
+  },
+  "话费": {
+    "meaning": "call charge",
+    "pinyin_num": "hua4 fei4",
+    "pinyin": "huà fèi",
+    "jyutping": "waa6 fai3"
+  },
+  "缓慢": {
+    "meaning": "slow",
+    "pinyin_num": "huan3 man4",
+    "pinyin": "huǎn màn",
+    "jyutping": "wun6 maan6"
+  },
+  "火锅": {
+    "meaning": "hotpot",
+    "pinyin_num": "huo3 guo1",
+    "pinyin": "huǒ guō",
+    "jyutping": "fo2 wo1"
+  },
+  "货物": {
+    "meaning": "goods",
+    "pinyin_num": "huo4 wu4",
+    "pinyin": "huò wù",
+    "jyutping": "fo3 mat6"
+  },
+  "及": {
+    "meaning": "and",
+    "pinyin_num": "ji2",
+    "pinyin": "jí",
+    "jyutping": "kap6"
+  },
+  "急需": {
+    "meaning": "to urgently need",
+    "pinyin_num": "ji2 xu1",
+    "pinyin": "jí xū",
+    "jyutping": "gap1 seoi1"
+  },
+  "纪录片": {
+    "meaning": "newsreel",
+    "pinyin_num": "ji4 lu4 pian4",
+    "pinyin": "jì lù piàn",
+    "jyutping": "gei2 luk6 pin3"
+  },
+  "纪念日": {
+    "meaning": "day of commemoration",
+    "pinyin_num": "ji4 nian4 ri4",
+    "pinyin": "jì niàn rì",
+    "jyutping": "gei2 nim6 jat6"
+  },
+  "加深": {
+    "meaning": "to deepen",
+    "pinyin_num": "jia1 shen1",
+    "pinyin": "jiā shēn",
+    "jyutping": "gaa1 sam1"
+  },
+  "讲述": {
+    "meaning": "to talk about; to narrate; to give an account",
+    "pinyin_num": "jiang3 shu4",
+    "pinyin": "jiǎng shù",
+    "jyutping": "gong2 seot6"
+  },
+  "降水": {
+    "meaning": "rain and snow",
+    "pinyin_num": "jiang4 shui3",
+    "pinyin": "jiàng shuǐ",
+    "jyutping": "gong3 seoi2"
+  },
+  "近年来": {
+    "meaning": "for the past few years",
+    "pinyin_num": "jin4 nian2 lai2",
+    "pinyin": "jìn nián lái",
+    "jyutping": "gan6 nin4 loi4"
+  },
+  "久远": {
+    "meaning": "old",
+    "pinyin_num": "jiu3 yuan3",
+    "pinyin": "jiǔ yuǎn",
+    "jyutping": "gau2 jyun5"
+  },
+  "橘子": {
+    "meaning": "tangerine",
+    "pinyin_num": "ju2 zi5",
+    "pinyin": "jú zi",
+    "jyutping": "gwat1 zi2"
+  },
+  "距": {
+    "meaning": "to be at a distance of ... from; to be apart from",
+    "pinyin_num": "ju4",
+    "pinyin": "jù",
+    "jyutping": "keoi5"
+  },
+  "客服": {
+    "meaning": "customer service",
+    "pinyin_num": "ke4 fu2",
+    "pinyin": "kè fú",
+    "jyutping": "haak3 fuk6"
+  },
+  "姥爷": {
+    "meaning": "maternal grandfather (dialectal)",
+    "pinyin_num": "lao3 ye5",
+    "pinyin": "lǎo ye",
+    "jyutping": "mou5 je4"
+  },
+  "离职": {
+    "meaning": "to leave one's job temporarily (e.g. for study)",
+    "pinyin_num": "li2 zhi2",
+    "pinyin": "lí zhí",
+    "jyutping": "lei4 zik1"
+  },
+  "路人": {
+    "meaning": "passer-by",
+    "pinyin_num": "lu4 ren2",
+    "pinyin": "lù rén",
+    "jyutping": "lou6 jan4"
+  },
+  "玫瑰": {
+    "meaning": "rugosa rose (shrub) (Rosa rugosa) (CL:棵[ke1])",
+    "pinyin_num": "mei2 gui1",
+    "pinyin": "méi guī",
+    "jyutping": "mui4 gwai1"
+  },
+  "美味": {
+    "meaning": "delicious",
+    "pinyin_num": "mei3 wei4",
+    "pinyin": "měi wèi",
+    "jyutping": "mei5 mei6"
+  },
+  "年夜饭": {
+    "meaning": "reunion dinner on Lunar New Year's Eve (Chinese New Year tradition)",
+    "pinyin_num": "nian2 ye4 fan4",
+    "pinyin": "nián yè fàn",
+    "jyutping": "nin4 je6 faan6"
+  },
+  "派出所": {
+    "meaning": "local police station",
+    "pinyin_num": "pai4 chu1 suo3",
+    "pinyin": "pài chū suǒ",
+    "jyutping": "paai3 ceot1 so2"
+  },
+  "跑道": {
+    "meaning": "athletic track",
+    "pinyin_num": "pao3 dao4",
+    "pinyin": "pǎo dào",
+    "jyutping": "paau2 dou6"
+  },
+  "陪伴": {
+    "meaning": "to accompany",
+    "pinyin_num": "pei2 ban4",
+    "pinyin": "péi bàn",
+    "jyutping": "pui4 bun6"
+  },
+  "配送": {
+    "meaning": "to put together an order and deliver it (i.e. 配貨|配货[pei4 huo4] and 送貨|送货[song4 huo4])",
+    "pinyin_num": "pei4 song4",
+    "pinyin": "pèi sòng",
+    "jyutping": "pui3 sung3"
+  },
+  "凭借": {
+    "meaning": "to rely on",
+    "pinyin_num": "ping2 jie4",
+    "pinyin": "píng jiè",
+    "jyutping": "pang4 ze3"
+  },
+  "亲朋好友": {
+    "meaning": "friends and family",
+    "pinyin_num": "qin1 peng2 hao3 you3",
+    "pinyin": "qīn péng hǎo yǒu",
+    "jyutping": "can1 pang4 hou2 jau5"
+  },
+  "亲情": {
+    "meaning": "affection",
+    "pinyin_num": "qin1 qing2",
+    "pinyin": "qīn qíng",
+    "jyutping": "can1 cing4"
+  },
+  "轻重": {
+    "meaning": "severity (of the case)",
+    "pinyin_num": "qing1 zhong4",
+    "pinyin": "qīng zhòng",
+    "jyutping": "hing1 cung5"
+  },
+  "人际": {
+    "meaning": "human relationships",
+    "pinyin_num": "ren2 ji4",
+    "pinyin": "rén jì",
+    "jyutping": "jan4 zai3"
+  },
+  "人体": {
+    "meaning": "human body",
+    "pinyin_num": "ren2 ti3",
+    "pinyin": "rén tǐ",
+    "jyutping": "jan4 tai2"
+  },
+  "删": {
+    "meaning": "to delete",
+    "pinyin_num": "shan1",
+    "pinyin": "shān",
+    "jyutping": "saan1"
+  },
+  "商家": {
+    "meaning": "merchant",
+    "pinyin_num": "shang1 jia1",
+    "pinyin": "shāng jiā",
+    "jyutping": "soeng1 gaa1"
+  },
+  "上传": {
+    "meaning": "to upload",
+    "pinyin_num": "shang4 chuan2",
+    "pinyin": "shàng chuán",
+    "jyutping": "soeng6 cyun4"
+  },
+  "烧烤": {
+    "meaning": "barbecue",
+    "pinyin_num": "shao1 kao3",
+    "pinyin": "shāo kǎo",
+    "jyutping": "siu1 haau1"
+  },
+  "深远": {
+    "meaning": "far-reaching",
+    "pinyin_num": "shen1 yuan3",
+    "pinyin": "shēn yuǎn",
+    "jyutping": "sam1 jyun5"
+  },
+  "升温": {
+    "meaning": "to become hot",
+    "pinyin_num": "sheng1 wen1",
+    "pinyin": "shēng wēn",
+    "jyutping": "sing1 wan1"
+  },
+  "省份": {
+    "meaning": "province",
+    "pinyin_num": "sheng3 fen4",
+    "pinyin": "shěng fèn",
+    "jyutping": "saang2 fan6"
+  },
+  "失恋": {
+    "meaning": "to lose one's love",
+    "pinyin_num": "shi1 lian4",
+    "pinyin": "shī liàn",
+    "jyutping": "sat1 lyun2"
+  },
+  "食用": {
+    "meaning": "to eat; to consume",
+    "pinyin_num": "shi2 yong4",
+    "pinyin": "shí yòng",
+    "jyutping": "sik6 jung6"
+  },
+  "试用": {
+    "meaning": "to try sth out",
+    "pinyin_num": "shi4 yong4",
+    "pinyin": "shì yòng",
+    "jyutping": "si3 jung6"
+  },
+  "售价": {
+    "meaning": "selling price",
+    "pinyin_num": "shou4 jia4",
+    "pinyin": "shòu jià",
+    "jyutping": "sau6 gaa3"
+  },
+  "树木": {
+    "meaning": "tree",
+    "pinyin_num": "shu4 mu4",
+    "pinyin": "shù mù",
+    "jyutping": "syu6 muk6"
+  },
+  "他人": {
+    "meaning": "another person; sb else; other people",
+    "pinyin_num": "ta1 ren2",
+    "pinyin": "tā rén",
+    "jyutping": "taa1 jan4"
+  },
+  "特产": {
+    "meaning": "special local product",
+    "pinyin_num": "te4 chan3",
+    "pinyin": "tè chǎn",
+    "jyutping": "dak6 caan2"
+  },
+  "甜品": {
+    "meaning": "dessert",
+    "pinyin_num": "tian2 pin3",
+    "pinyin": "tián pǐn",
+    "jyutping": "tim4 ban2"
+  },
+  "退还": {
+    "meaning": "to return (sth borrowed etc); to send back; to refund; to rebate",
+    "pinyin_num": "tui4 huan2",
+    "pinyin": "tuì huán",
+    "jyutping": "teoi3 waan4"
+  },
+  "外婆": {
+    "meaning": "(coll.) mother's mother",
+    "pinyin_num": "wai4 po2",
+    "pinyin": "wài pó",
+    "jyutping": "ngoi6 po4"
+  },
+  "外形": {
+    "meaning": "figure",
+    "pinyin_num": "wai4 xing2",
+    "pinyin": "wài xíng",
+    "jyutping": "ngoi6 jing4"
+  },
+  "问卷": {
+    "meaning": "questionnaire",
+    "pinyin_num": "wen4 juan4",
+    "pinyin": "wèn juàn",
+    "jyutping": "man6 gyun2"
+  },
+  "现代化": {
+    "meaning": "modernization",
+    "pinyin_num": "xian4 dai4 hua4",
+    "pinyin": "xiàn dài huà",
+    "jyutping": "jin6 doi6 faa3"
+  },
+  "相册": {
+    "meaning": "photo album",
+    "pinyin_num": "xiang4 ce4",
+    "pinyin": "xiàng cè",
+    "jyutping": "soeng1 caak3"
+  },
+  "销量": {
+    "meaning": "sales volume",
+    "pinyin_num": "xiao1 liang4",
+    "pinyin": "xiāo liàng",
+    "jyutping": "siu1 loeng4"
+  },
+  "行走": {
+    "meaning": "to walk",
+    "pinyin_num": "xing2 zou3",
+    "pinyin": "xíng zǒu",
+    "jyutping": "hang4 zau2"
+  },
+  "需": {
+    "meaning": "to require",
+    "pinyin_num": "xu1",
+    "pinyin": "xū",
+    "jyutping": "seoi1"
+  },
+  "雪糕": {
+    "meaning": "ice cream bar; ice cream popsicle",
+    "pinyin_num": "xue3 gao1",
+    "pinyin": "xuě gāo",
+    "jyutping": "syut3 gou1"
+  },
+  "要不是": {
+    "meaning": "if it were not for",
+    "pinyin_num": "yao4 bu5 shi4",
+    "pinyin": "yào bu shì",
+    "jyutping": "jiu3 bat1 si6"
+  },
+  "夜市": {
+    "meaning": "night market",
+    "pinyin_num": "ye4 shi4",
+    "pinyin": "yè shì",
+    "jyutping": "je6 si5"
+  },
+  "迎": {
+    "meaning": "to welcome; to meet",
+    "pinyin_num": "ying2",
+    "pinyin": "yíng",
+    "jyutping": "jing4"
+  },
+  "用力": {
+    "meaning": "to exert oneself physically",
+    "pinyin_num": "yong4 li4",
+    "pinyin": "yòng lì",
+    "jyutping": "jung6 lik6"
+  },
+  "邮寄": {
+    "meaning": "to mail",
+    "pinyin_num": "you2 ji4",
+    "pinyin": "yóu jì",
+    "jyutping": "jau4 gei3"
+  },
+  "油条": {
+    "meaning": "youtiao (deep-fried breadstick)",
+    "pinyin_num": "you2 tiao2",
+    "pinyin": "yóu tiáo",
+    "jyutping": "jau4 tiu4"
+  },
+  "有益": {
+    "meaning": "useful",
+    "pinyin_num": "you3 yi4",
+    "pinyin": "yǒu yì",
+    "jyutping": "jau5 jik1"
+  },
+  "有助于": {
+    "meaning": "to contribute to; to promote",
+    "pinyin_num": "you3 zhu4 yu2",
+    "pinyin": "yǒu zhù yú",
+    "jyutping": "jau5 zo6 jyu1"
+  },
+  "语文": {
+    "meaning": "literature and language",
+    "pinyin_num": "yu3 wen2",
+    "pinyin": "yǔ wén",
+    "jyutping": "jyu5 man4"
+  },
+  "运费": {
+    "meaning": "freight fee",
+    "pinyin_num": "yun4 fei4",
+    "pinyin": "yùn fèi",
+    "jyutping": "wan6 fai3"
+  },
+  "在线": {
+    "meaning": "online; connected to the Internet",
+    "pinyin_num": "zai4 xian4",
+    "pinyin": "zài xiàn",
+    "jyutping": "zoi6 sin3"
+  },
+  "展出": {
+    "meaning": "to put on display",
+    "pinyin_num": "zhan3 chu1",
+    "pinyin": "zhǎn chū",
+    "jyutping": "zin2 ceot1"
+  },
+  "账号": {
+    "meaning": "account number; account; username",
+    "pinyin_num": "zhang4 hao4",
+    "pinyin": "zhàng hào",
+    "jyutping": "zoeng3 hou6"
+  },
+  "折扣": {
+    "meaning": "discount",
+    "pinyin_num": "zhe2 kou4",
+    "pinyin": "zhé kòu",
+    "jyutping": "zit3 kau3"
+  },
+  "职场": {
+    "meaning": "workplace",
+    "pinyin_num": "zhi2 chang3",
+    "pinyin": "zhí chǎng",
+    "jyutping": "zik1 coeng4"
+  },
+  "主食": {
+    "meaning": "staple food",
+    "pinyin_num": "zhu3 shi2",
+    "pinyin": "zhǔ shí",
+    "jyutping": "zyu2 sik6"
+  },
+  "住宿": {
+    "meaning": "to stay at",
+    "pinyin_num": "zhu4 su4",
+    "pinyin": "zhù sù",
+    "jyutping": "zyu6 suk1"
+  },
+  "住址": {
+    "meaning": "address",
+    "pinyin_num": "zhu4 zhi3",
+    "pinyin": "zhù zhǐ",
+    "jyutping": "zyu6 zi2"
+  },
+  "白白": {
+    "meaning": "in vain",
+    "pinyin_num": "bai2 bai2",
+    "pinyin": "bái bái",
+    "jyutping": "baak6 baak6"
+  },
+  "摆放": {
+    "meaning": "to set up; to arrange; to lay out",
+    "pinyin_num": "bai3 fang4",
+    "pinyin": "bǎi fàng",
+    "jyutping": "baai2 fong3"
+  },
+  "棒球": {
+    "meaning": "baseball",
+    "pinyin_num": "bang4 qiu2",
+    "pinyin": "bàng qiú",
+    "jyutping": "paang5 kau4"
+  },
+  "保暖": {
+    "meaning": "to keep warm",
+    "pinyin_num": "bao3 nuan3",
+    "pinyin": "bǎo nuǎn",
+    "jyutping": "bou2 nyun5"
+  },
+  "保修": {
+    "meaning": "to promise to keep sth in good repair",
+    "pinyin_num": "bao3 xiu1",
+    "pinyin": "bǎo xiū",
+    "jyutping": "bou2 sau1"
+  },
+  "北美洲": {
+    "meaning": "North America",
+    "pinyin_num": "Bei3 mei3 zhou1",
+    "pinyin": "Běi měi zhōu",
+    "jyutping": "bak1 mei5 zau1"
+  },
+  "备用": {
+    "meaning": "reserve",
+    "pinyin_num": "bei4 yong4",
+    "pinyin": "bèi yòng",
+    "jyutping": "bei6 jung6"
+  },
+  "倍增": {
+    "meaning": "to double",
+    "pinyin_num": "bei4 zeng1",
+    "pinyin": "bèi zēng",
+    "jyutping": "pui5 zang1"
+  },
+  "编写": {
+    "meaning": "to compile",
+    "pinyin_num": "bian1 xie3",
+    "pinyin": "biān xiě",
+    "jyutping": "pin1 se2"
+  },
+  "便捷": {
+    "meaning": "convenient and fast",
+    "pinyin_num": "bian4 jie2",
+    "pinyin": "biàn jié",
+    "jyutping": "bin6 zit6"
+  },
+  "不适": {
+    "meaning": "unwell",
+    "pinyin_num": "bu4 shi4",
+    "pinyin": "bù shì",
+    "jyutping": "bat1 sik1"
+  },
+  "不得": {
+    "meaning": "must not",
+    "pinyin_num": "bu4 de2",
+    "pinyin": "bù dé",
+    "jyutping": "bat1 dak1"
+  },
+  "不宜": {
+    "meaning": "not suitable",
+    "pinyin_num": "bu4 yi2",
+    "pinyin": "bù yí",
+    "jyutping": "bat1 ji4"
+  },
+  "不已": {
+    "meaning": "(used after a verb) endlessly; incessantly",
+    "pinyin_num": "bu4 yi3",
+    "pinyin": "bù yǐ",
+    "jyutping": "bat1 ji5"
+  },
+  "才华": {
+    "meaning": "talent",
+    "pinyin_num": "cai2 hua2",
+    "pinyin": "cái huá",
+    "jyutping": "coi4 waa4"
+  },
+  "财物": {
+    "meaning": "property",
+    "pinyin_num": "cai2 wu4",
+    "pinyin": "cái wù",
+    "jyutping": "coi4 mat6"
+  },
+  "材质": {
+    "meaning": "texture of timber",
+    "pinyin_num": "cai2 zhi4",
+    "pinyin": "cái zhì",
+    "jyutping": "coi4 zat1"
+  },
+  "产出": {
+    "meaning": "to produce (graduates, breast milk, toxic waste, creative ideas etc)",
+    "pinyin_num": "chan3 chu1",
+    "pinyin": "chǎn chū",
+    "jyutping": "caan2 ceot1"
+  },
+  "产地": {
+    "meaning": "source (of a product)",
+    "pinyin_num": "chan3 di4",
+    "pinyin": "chǎn dì",
+    "jyutping": "caan2 dei6"
+  },
+  "常温": {
+    "meaning": "room temperature",
+    "pinyin_num": "chang2 wen1",
+    "pinyin": "cháng wēn",
+    "jyutping": "soeng4 wan1"
+  },
+  "场次": {
+    "meaning": "the number of showings of a movie, play etc",
+    "pinyin_num": "chang3 ci4",
+    "pinyin": "chǎng cì",
+    "jyutping": "coeng4 ci3"
+  },
+  "厂家": {
+    "meaning": "factory; manufacturer",
+    "pinyin_num": "chang3 jia1",
+    "pinyin": "chǎng jiā",
+    "jyutping": "cong2 gaa1"
+  },
+  "撤回": {
+    "meaning": "to recall",
+    "pinyin_num": "che4 hui2",
+    "pinyin": "chè huí",
+    "jyutping": "cit3 wui4"
+  },
+  "称作": {
+    "meaning": "to be called; to be known as",
+    "pinyin_num": "cheng1 zuo4",
+    "pinyin": "chēng zuò",
+    "jyutping": "cing1 zok3"
+  },
+  "成千上万": {
+    "meaning": "lit. by the thousands and tens of thousands (idiom)",
+    "pinyin_num": "cheng2 qian1 shang4 wan4",
+    "pinyin": "chéng qiān shàng wàn",
+    "jyutping": "sing4 cin1 soeng6 maan6"
+  },
+  "出境": {
+    "meaning": "to leave a country or region",
+    "pinyin_num": "chu1 jing4",
+    "pinyin": "chū jìng",
+    "jyutping": "ceot1 ging2"
+  },
+  "出力": {
+    "meaning": "to exert oneself",
+    "pinyin_num": "chu1 li4",
+    "pinyin": "chū lì",
+    "jyutping": "ceot1 lik6"
+  },
+  "出游": {
+    "meaning": "to go on a tour",
+    "pinyin_num": "chu1 you2",
+    "pinyin": "chū yóu",
+    "jyutping": "ceot1 jau4"
+  },
+  "穿过": {
+    "meaning": "to pass through",
+    "pinyin_num": "chuan1 guo4",
+    "pinyin": "chuān guò",
+    "jyutping": "cyun1 gwo3"
+  },
+  "传承": {
+    "meaning": "to pass on (to future generations)",
+    "pinyin_num": "chuan2 cheng2",
+    "pinyin": "chuán chéng",
+    "jyutping": "cyun4 sing4"
+  },
+  "传染病": {
+    "meaning": "infectious disease; contagious disease; communicable disease",
+    "pinyin_num": "chuan2 ran3 bing4",
+    "pinyin": "chuán rǎn bìng",
+    "jyutping": "cyun4 jim5 beng6"
+  },
+  "瓷器": {
+    "meaning": "chinaware",
+    "pinyin_num": "ci2 qi4",
+    "pinyin": "cí qì",
+    "jyutping": "ci4 hei3"
+  },
+  "匆匆": {
+    "meaning": "hurriedly",
+    "pinyin_num": "cong1 cong1",
+    "pinyin": "cōng cōng",
+    "jyutping": "cung1 cung1"
+  },
+  "从未": {
+    "meaning": "never",
+    "pinyin_num": "cong2 wei4",
+    "pinyin": "cóng wèi",
+    "jyutping": "cung4 mei6"
+  },
+  "从业": {
+    "meaning": "to practice (a trade)",
+    "pinyin_num": "cong2 ye4",
+    "pinyin": "cóng yè",
+    "jyutping": "cung4 jip6"
+  },
+  "存储": {
+    "meaning": "to store up",
+    "pinyin_num": "cun2 chu3",
+    "pinyin": "cún chǔ",
+    "jyutping": "cyun4 cyu5"
+  },
+  "打卡": {
+    "meaning": "(of an employee) to clock on (or off); to punch in (or out)",
+    "pinyin_num": "da3 ka3",
+    "pinyin": "dǎ kǎ",
+    "jyutping": "daa2 kaa1"
+  },
+  "大吃一惊": {
+    "meaning": "(idiom) astounded; flabbergasted; taken aback",
+    "pinyin_num": "da4 chi1 yi1 jing1",
+    "pinyin": "dà chī yī jīng",
+    "jyutping": "daai6 hek3 jat1 ging1"
+  },
+  "大地": {
+    "meaning": "earth",
+    "pinyin_num": "da4 di4",
+    "pinyin": "dà dì",
+    "jyutping": "daai6 dei6"
+  },
+  "大幅": {
+    "meaning": "large-format (picture, banner, photo etc)",
+    "pinyin_num": "da4 fu2",
+    "pinyin": "dà fú",
+    "jyutping": "daai6 fuk1"
+  },
+  "大洋洲": {
+    "meaning": "Oceania",
+    "pinyin_num": "Da4 yang2 zhou1",
+    "pinyin": "Dà yáng zhōu",
+    "jyutping": "daai6 joeng4 zau1"
+  },
+  "当今": {
+    "meaning": "the present time",
+    "pinyin_num": "dang1 jin1",
+    "pinyin": "dāng jīn",
+    "jyutping": "dong1 gam1"
+  },
+  "当下": {
+    "meaning": "immediately",
+    "pinyin_num": "dang1 xia4",
+    "pinyin": "dāng xià",
+    "jyutping": "dong1 haa6"
+  },
+  "导师": {
+    "meaning": "tutor",
+    "pinyin_num": "dao3 shi1",
+    "pinyin": "dǎo shī",
+    "jyutping": "dou6 si1"
+  },
+  "得知": {
+    "meaning": "to find out",
+    "pinyin_num": "de2 zhi1",
+    "pinyin": "dé zhī",
+    "jyutping": "dak1 zi1"
+  },
+  "低碳": {
+    "meaning": "(attributive) low-carbon; low-carb (diet)",
+    "pinyin_num": "di1 tan4",
+    "pinyin": "dī tàn",
+    "jyutping": "dai1 taan3"
+  },
+  "地域": {
+    "meaning": "area",
+    "pinyin_num": "di4 yu4",
+    "pinyin": "dì yù",
+    "jyutping": "dei6 wik6"
+  },
+  "点击": {
+    "meaning": "to hit",
+    "pinyin_num": "dian3 ji1",
+    "pinyin": "diǎn jī",
+    "jyutping": "dim2 gik1"
+  },
+  "店铺": {
+    "meaning": "store",
+    "pinyin_num": "dian4 pu4",
+    "pinyin": "diàn pù",
+    "jyutping": "dim3 pou1"
+  },
+  "钓鱼": {
+    "meaning": "to fish (with line and hook); to angle",
+    "pinyin_num": "diao4 yu2",
+    "pinyin": "diào yú",
+    "jyutping": "diu3 jyu4"
+  },
+  "订单": {
+    "meaning": "(purchase) order",
+    "pinyin_num": "ding4 dan1",
+    "pinyin": "dìng dān",
+    "jyutping": "ding3 daan1"
+  },
+  "订婚": {
+    "meaning": "to get engaged",
+    "pinyin_num": "ding4 hun1",
+    "pinyin": "dìng hūn",
+    "jyutping": "ding3 fan1"
+  },
+  "定制": {
+    "meaning": "custom-made; made-to-order",
+    "pinyin_num": "ding4 zhi4",
+    "pinyin": "dìng zhì",
+    "jyutping": "ding6 zai3"
+  },
+  "动漫": {
+    "meaning": "cartoons and comics",
+    "pinyin_num": "dong4 man4",
+    "pinyin": "dòng màn",
+    "jyutping": "dung6 maan6"
+  },
+  "动听": {
+    "meaning": "pleasant to listen to",
+    "pinyin_num": "dong4 ting1",
+    "pinyin": "dòng tīng",
+    "jyutping": "dung6 ting1"
+  },
+  "短缺": {
+    "meaning": "shortage",
+    "pinyin_num": "duan3 que1",
+    "pinyin": "duǎn quē",
+    "jyutping": "dyun2 kyut3"
+  },
+  "对接": {
+    "meaning": "to join up",
+    "pinyin_num": "dui4 jie1",
+    "pinyin": "duì jiē",
+    "jyutping": "deoi3 zip3"
+  },
+  "多才多艺": {
+    "meaning": "multitalented",
+    "pinyin_num": "duo1 cai2 duo1 yi4",
+    "pinyin": "duō cái duō yì",
+    "jyutping": "do1 coi4 do1 ngai6"
+  },
+  "多元": {
+    "meaning": "poly-",
+    "pinyin_num": "duo1 yuan2",
+    "pinyin": "duō yuán",
+    "jyutping": "do1 jyun4"
+  },
+  "躲避": {
+    "meaning": "to hide",
+    "pinyin_num": "duo3 bi4",
+    "pinyin": "duǒ bì",
+    "jyutping": "do2 bei6"
+  },
+  "发光": {
+    "meaning": "to emit light; to shine; to glow; to glisten; to be luminous",
+    "pinyin_num": "fa1 guang1",
+    "pinyin": "fā guāng",
+    "jyutping": "faat3 gwong1"
+  },
+  "法定": {
+    "meaning": "statutory; law-based; legal",
+    "pinyin_num": "fa3 ding4",
+    "pinyin": "fǎ dìng",
+    "jyutping": "faat3 ding6"
+  },
+  "方方面面": {
+    "meaning": "all sides; all aspects",
+    "pinyin_num": "fang1 fang1 mian4 mian4",
+    "pinyin": "fāng fāng miàn miàn",
+    "jyutping": "fong1 fong1 min6 min6"
+  },
+  "访谈": {
+    "meaning": "to visit and discuss",
+    "pinyin_num": "fang3 tan2",
+    "pinyin": "fǎng tán",
+    "jyutping": "fong2 taam4"
+  },
+  "放飞": {
+    "meaning": "to allow to fly",
+    "pinyin_num": "fang4 fei1",
+    "pinyin": "fàng fēi",
+    "jyutping": "fong3 fei1"
+  },
+  "飞速": {
+    "meaning": "swift",
+    "pinyin_num": "fei1 su4",
+    "pinyin": "fēi sù",
+    "jyutping": "fei1 cuk1"
+  },
+  "肥胖": {
+    "meaning": "fat; obese",
+    "pinyin_num": "fei2 pang4",
+    "pinyin": "féi pàng",
+    "jyutping": "fei4 bun6"
+  },
+  "肺炎": {
+    "meaning": "pneumonia",
+    "pinyin_num": "fei4 yan2",
+    "pinyin": "fèi yán",
+    "jyutping": "fai3 jim4"
+  },
+  "分级": {
+    "meaning": "to rank",
+    "pinyin_num": "fen1 ji2",
+    "pinyin": "fēn jí",
+    "jyutping": "fan1 kap1"
+  },
+  "分期": {
+    "meaning": "by stages",
+    "pinyin_num": "fen1 qi1",
+    "pinyin": "fēn qī",
+    "jyutping": "fan1 kei4"
+  },
+  "氛围": {
+    "meaning": "ambience; atmosphere",
+    "pinyin_num": "fen1 wei2",
+    "pinyin": "fēn wéi",
+    "jyutping": "fan1 wai4"
+  },
+  "粉": {
+    "meaning": "powder",
+    "pinyin_num": "fen3",
+    "pinyin": "fěn",
+    "jyutping": "fan2"
+  },
+  "风力": {
+    "meaning": "wind force",
+    "pinyin_num": "feng1 li4",
+    "pinyin": "fēng lì",
+    "jyutping": "fung1 lik6"
+  },
+  "风雨": {
+    "meaning": "wind and rain",
+    "pinyin_num": "feng1 yu3",
+    "pinyin": "fēng yǔ",
+    "jyutping": "fung1 jyu5"
+  },
+  "服用": {
+    "meaning": "to take (medicine)",
+    "pinyin_num": "fu2 yong4",
+    "pinyin": "fú yòng",
+    "jyutping": "fuk6 jung6"
+  },
+  "负面": {
+    "meaning": "negative",
+    "pinyin_num": "fu4 mian4",
+    "pinyin": "fù miàn",
+    "jyutping": "fu6 min6"
+  },
+  "改编": {
+    "meaning": "to adapt",
+    "pinyin_num": "gai3 bian1",
+    "pinyin": "gǎi biān",
+    "jyutping": "goi2 pin1"
+  },
+  "概率": {
+    "meaning": "probability (math.)",
+    "pinyin_num": "gai4 lu:4",
+    "pinyin": "gài lù:",
+    "jyutping": "koi3 seot1"
+  },
+  "高端": {
+    "meaning": "high-end",
+    "pinyin_num": "gao1 duan1",
+    "pinyin": "gāo duān",
+    "jyutping": "gou1 dyun1"
+  },
+  "高新技术": {
+    "meaning": "high tech",
+    "pinyin_num": "gao1 xin1 ji4 shu4",
+    "pinyin": "gāo xīn jì shù",
+    "jyutping": "gou1 san1 gei6 seot6"
+  },
+  "工地": {
+    "meaning": "construction site",
+    "pinyin_num": "gong1 di4",
+    "pinyin": "gōng dì",
+    "jyutping": "gung1 dei6"
+  },
+  "工序": {
+    "meaning": "working procedure",
+    "pinyin_num": "gong1 xu4",
+    "pinyin": "gōng xù",
+    "jyutping": "gung1 zeoi6"
+  },
+  "公益": {
+    "meaning": "public good; public welfare; public interest",
+    "pinyin_num": "gong1 yi4",
+    "pinyin": "gōng yì",
+    "jyutping": "gung1 jik1"
+  },
+  "古迹": {
+    "meaning": "places of historic interest",
+    "pinyin_num": "gu3 ji4",
+    "pinyin": "gǔ jì",
+    "jyutping": "gu2 zik1"
+  },
+  "古人": {
+    "meaning": "people of ancient times",
+    "pinyin_num": "gu3 ren2",
+    "pinyin": "gǔ rén",
+    "jyutping": "gu2 jan4"
+  },
+  "股市": {
+    "meaning": "stock market",
+    "pinyin_num": "gu3 shi4",
+    "pinyin": "gǔ shì",
+    "jyutping": "gu2 si5"
+  },
+  "观赏": {
+    "meaning": "to look at sth with pleasure; to watch (sth marvelous)",
+    "pinyin_num": "guan1 shang3",
+    "pinyin": "guān shǎng",
+    "jyutping": "gun1 soeng2"
+  },
+  "官员": {
+    "meaning": "official (in an organization or government)",
+    "pinyin_num": "guan1 yuan2",
+    "pinyin": "guān yuán",
+    "jyutping": "gun1 jyun4"
+  },
+  "贵重": {
+    "meaning": "precious",
+    "pinyin_num": "gui4 zhong4",
+    "pinyin": "guì zhòng",
+    "jyutping": "gwai3 cung5"
+  },
+  "棍": {
+    "meaning": "stick; rod; truncheon",
+    "pinyin_num": "gun4",
+    "pinyin": "gùn",
+    "jyutping": "gwan3"
+  },
+  "国宝": {
+    "meaning": "national treasure",
+    "pinyin_num": "guo2 bao3",
+    "pinyin": "guó bǎo",
+    "jyutping": "gwok3 bou2"
+  },
+  "国情": {
+    "meaning": "the characteristics and circumstances particular to a country",
+    "pinyin_num": "guo2 qing2",
+    "pinyin": "guó qíng",
+    "jyutping": "gwok3 cing4"
+  },
+  "海内外": {
+    "meaning": "domestic and international; at home and abroad",
+    "pinyin_num": "hai3 nei4 wai4",
+    "pinyin": "hǎi nèi wài",
+    "jyutping": "hoi2 noi6 ngoi6"
+  },
+  "海岸": {
+    "meaning": "coastal",
+    "pinyin_num": "hai3 an4",
+    "pinyin": "hǎi àn",
+    "jyutping": "hoi2 ngon6"
+  },
+  "海面": {
+    "meaning": "the surface of the sea; ocean surface",
+    "pinyin_num": "hai3 mian4",
+    "pinyin": "hǎi miàn",
+    "jyutping": "hoi2 min6"
+  },
+  "海域": {
+    "meaning": "sea area",
+    "pinyin_num": "hai3 yu4",
+    "pinyin": "hǎi yù",
+    "jyutping": "hoi2 wik6"
+  },
+  "寒冬": {
+    "meaning": "cold winter",
+    "pinyin_num": "han2 dong1",
+    "pinyin": "hán dōng",
+    "jyutping": "hon4 dung1"
+  },
+  "旱灾": {
+    "meaning": "drought",
+    "pinyin_num": "han4 zai1",
+    "pinyin": "hàn zāi",
+    "jyutping": "hon5 zoi1"
+  },
+  "毫不": {
+    "meaning": "hardly",
+    "pinyin_num": "hao2 bu4",
+    "pinyin": "háo bù",
+    "jyutping": "hou4 bat1"
+  },
+  "好不": {
+    "meaning": "not at all ...",
+    "pinyin_num": "hao3 bu4",
+    "pinyin": "hǎo bù",
+    "jyutping": "hou2 bat1"
+  },
+  "好感": {
+    "meaning": "good opinion",
+    "pinyin_num": "hao3 gan3",
+    "pinyin": "hǎo gǎn",
+    "jyutping": "hou2 gam2"
+  },
+  "好容易": {
+    "meaning": "(idiomatic usage) with great difficulty",
+    "pinyin_num": "hao3 rong2 yi4",
+    "pinyin": "hǎo róng yì",
+    "jyutping": "hou2 jung4 ji6"
+  },
+  "后期": {
+    "meaning": "late stage",
+    "pinyin_num": "hou4 qi1",
+    "pinyin": "hòu qī",
+    "jyutping": "hau6 kei4"
+  },
+  "后人": {
+    "meaning": "later generation",
+    "pinyin_num": "hou4 ren2",
+    "pinyin": "hòu rén",
+    "jyutping": "hau6 jan4"
+  },
+  "后退": {
+    "meaning": "to recoil; to draw back; to fall back; to retreat",
+    "pinyin_num": "hou4 tui4",
+    "pinyin": "hòu tuì",
+    "jyutping": "hau6 teoi3"
+  },
+  "后者": {
+    "meaning": "the latter",
+    "pinyin_num": "hou4 zhe3",
+    "pinyin": "hòu zhě",
+    "jyutping": "hau6 ze2"
+  },
+  "互助": {
+    "meaning": "to help each other",
+    "pinyin_num": "hu4 zhu4",
+    "pinyin": "hù zhù",
+    "jyutping": "wu6 zo6"
+  },
+  "花朵": {
+    "meaning": "flower",
+    "pinyin_num": "hua1 duo3",
+    "pinyin": "huā duǒ",
+    "jyutping": "faa1 do2"
+  },
+  "滑冰": {
+    "meaning": "to skate",
+    "pinyin_num": "hua2 bing1",
+    "pinyin": "huá bīng",
+    "jyutping": "waat6 bing1"
+  },
+  "滑行": {
+    "meaning": "to slide",
+    "pinyin_num": "hua2 xing2",
+    "pinyin": "huá xíng",
+    "jyutping": "waat6 hang4"
+  },
+  "滑雪": {
+    "meaning": "to ski",
+    "pinyin_num": "hua2 xue3",
+    "pinyin": "huá xuě",
+    "jyutping": "waat6 syut3"
+  },
+  "怀": {
+    "meaning": "bosom",
+    "pinyin_num": "huai2",
+    "pinyin": "huái",
+    "jyutping": "waai4"
+  },
+  "患": {
+    "meaning": "to suffer (from illness)",
+    "pinyin_num": "huan4",
+    "pinyin": "huàn",
+    "jyutping": "waan6"
+  },
+  "货车": {
+    "meaning": "truck",
+    "pinyin_num": "huo4 che1",
+    "pinyin": "huò chē",
+    "jyutping": "fo3 ce1"
+  },
+  "击败": {
+    "meaning": "to defeat",
+    "pinyin_num": "ji1 bai4",
+    "pinyin": "jī bài",
+    "jyutping": "gik1 baai6"
+  },
+  "极为": {
+    "meaning": "extremely; exceedingly",
+    "pinyin_num": "ji2 wei2",
+    "pinyin": "jí wéi",
+    "jyutping": "gik6 wai4"
+  },
+  "技艺": {
+    "meaning": "skill",
+    "pinyin_num": "ji4 yi4",
+    "pinyin": "jì yì",
+    "jyutping": "gei6 ngai6"
+  },
+  "加倍": {
+    "meaning": "to double",
+    "pinyin_num": "jia1 bei4",
+    "pinyin": "jiā bèi",
+    "jyutping": "gaa1 pui5"
+  },
+  "家家户户": {
+    "meaning": "each and every family (idiom)",
+    "pinyin_num": "jia1 jia1 hu4 hu4",
+    "pinyin": "jiā jiā hù hù",
+    "jyutping": "gaa1 gaa1 wu6 wu6"
+  },
+  "家居": {
+    "meaning": "home; residence",
+    "pinyin_num": "jia1 ju1",
+    "pinyin": "jiā jū",
+    "jyutping": "gaa1 geoi1"
+  },
+  "加重": {
+    "meaning": "to make heavier",
+    "pinyin_num": "jia1 zhong4",
+    "pinyin": "jiā zhòng",
+    "jyutping": "gaa1 cung5"
+  },
+  "艰辛": {
+    "meaning": "hardships",
+    "pinyin_num": "jian1 xin1",
+    "pinyin": "jiān xīn",
+    "jyutping": "gaan1 san1"
+  },
+  "减弱": {
+    "meaning": "to weaken; to diminish",
+    "pinyin_num": "jian3 ruo4",
+    "pinyin": "jiǎn ruò",
+    "jyutping": "gaam2 joek6"
+  },
+  "减压": {
+    "meaning": "to reduce pressure",
+    "pinyin_num": "jian3 ya1",
+    "pinyin": "jiǎn yā",
+    "jyutping": "gaam2 aat3"
+  },
+  "建筑物": {
+    "meaning": "building",
+    "pinyin_num": "jian4 zhu4 wu4",
+    "pinyin": "jiàn zhù wù",
+    "jyutping": "gin3 zuk1 mat6"
+  },
+  "讲解": {
+    "meaning": "to explain",
+    "pinyin_num": "jiang3 jie3",
+    "pinyin": "jiǎng jiě",
+    "jyutping": "gong2 gaai2"
+  },
+  "奖牌": {
+    "meaning": "medal (awarded as a prize)",
+    "pinyin_num": "jiang3 pai2",
+    "pinyin": "jiǎng pái",
+    "jyutping": "zoeng2 paai4"
+  },
+  "奖品": {
+    "meaning": "award",
+    "pinyin_num": "jiang3 pin3",
+    "pinyin": "jiǎng pǐn",
+    "jyutping": "zoeng2 ban2"
+  },
+  "焦虑": {
+    "meaning": "anxious",
+    "pinyin_num": "jiao1 lu:4",
+    "pinyin": "jiāo lù:",
+    "jyutping": "ziu1 leoi6"
+  },
+  "交谈": {
+    "meaning": "to discuss; to converse",
+    "pinyin_num": "jiao1 tan2",
+    "pinyin": "jiāo tán",
+    "jyutping": "gaau1 taam4"
+  },
+  "郊外": {
+    "meaning": "outskirts",
+    "pinyin_num": "jiao1 wai4",
+    "pinyin": "jiāo wài",
+    "jyutping": "gaau1 ngoi6"
+  },
+  "较为": {
+    "meaning": "comparatively",
+    "pinyin_num": "jiao4 wei2",
+    "pinyin": "jiào wéi",
+    "jyutping": "gaau3 wai4"
+  },
+  "结尾": {
+    "meaning": "ending",
+    "pinyin_num": "jie2 wei3",
+    "pinyin": "jié wěi",
+    "jyutping": "git3 mei5"
+  },
+  "解答": {
+    "meaning": "to solve (a problem)",
+    "pinyin_num": "jie3 da2",
+    "pinyin": "jiě dá",
+    "jyutping": "gaai2 daap3"
+  },
+  "解读": {
+    "meaning": "to decipher",
+    "pinyin_num": "jie3 du2",
+    "pinyin": "jiě dú",
+    "jyutping": "gaai2 duk6"
+  },
+  "金子": {
+    "meaning": "Kaneko (Japanese surname)/ gold",
+    "pinyin_num": "Jin1 zi3",
+    "pinyin": "Jīn zǐ",
+    "jyutping": "gam1 zi2"
+  },
+  "进度": {
+    "meaning": "rate of progress",
+    "pinyin_num": "jin4 du4",
+    "pinyin": "jìn dù",
+    "jyutping": "zeon3 dou6"
+  },
+  "精准": {
+    "meaning": "accurate",
+    "pinyin_num": "jing1 zhun3",
+    "pinyin": "jīng zhǔn",
+    "jyutping": "zing1 zeon2"
+  },
+  "景观": {
+    "meaning": "landscape",
+    "pinyin_num": "jing3 guan1",
+    "pinyin": "jǐng guān",
+    "jyutping": "ging2 gun1"
+  },
+  "就读": {
+    "meaning": "to go to school",
+    "pinyin_num": "jiu4 du2",
+    "pinyin": "jiù dú",
+    "jyutping": "zau6 duk6"
+  },
+  "菊花": {
+    "meaning": "chrysanthemum",
+    "pinyin_num": "ju2 hua1",
+    "pinyin": "jú huā",
+    "jyutping": "guk1 faa1"
+  },
+  "聚集": {
+    "meaning": "to assemble; to gather",
+    "pinyin_num": "ju4 ji2",
+    "pinyin": "jù jí",
+    "jyutping": "zeoi6 zaap6"
+  },
+  "卡片": {
+    "meaning": "card",
+    "pinyin_num": "ka3 pian4",
+    "pinyin": "kǎ piàn",
+    "jyutping": "kaa1 pin3"
+  },
+  "开启": {
+    "meaning": "to open",
+    "pinyin_num": "kai1 qi3",
+    "pinyin": "kāi qǐ",
+    "jyutping": "hoi1 kai2"
+  },
+  "看似": {
+    "meaning": "to look as if; to seem",
+    "pinyin_num": "kan4 si4",
+    "pinyin": "kàn sì",
+    "jyutping": "hon3 ci5"
+  },
+  "看中": {
+    "meaning": "to have a preference for",
+    "pinyin_num": "kan4 zhong4",
+    "pinyin": "kàn zhòng",
+    "jyutping": "hon3 zung1"
+  },
+  "看重": {
+    "meaning": "to regard as important; to value",
+    "pinyin_num": "kan4 zhong4",
+    "pinyin": "kàn zhòng",
+    "jyutping": "hon3 cung5"
+  },
+  "科幻": {
+    "meaning": "science fiction",
+    "pinyin_num": "ke1 huan4",
+    "pinyin": "kē huàn",
+    "jyutping": "fo1 waan6"
+  },
+  "科普": {
+    "meaning": "popularization of science (abbr. for 科學普及|科学普及[ke1xue2 pu3ji2])",
+    "pinyin_num": "ke1 pu3",
+    "pinyin": "kē pǔ",
+    "jyutping": "fo1 pou2"
+  },
+  "空地": {
+    "meaning": "air-to-surface (missile)/ vacant land",
+    "pinyin_num": "kong1 di4",
+    "pinyin": "kōng dì",
+    "jyutping": "hung1 dei6"
+  },
+  "口感": {
+    "meaning": "mouthfeel; texture (of food)",
+    "pinyin_num": "kou3 gan3",
+    "pinyin": "kǒu gǎn",
+    "jyutping": "hau2 gam2"
+  },
+  "夸奖": {
+    "meaning": "to praise",
+    "pinyin_num": "kua1 jiang3",
+    "pinyin": "kuā jiǎng",
+    "jyutping": "kwaa1 zoeng2"
+  },
+  "快捷": {
+    "meaning": "quick",
+    "pinyin_num": "kuai4 jie2",
+    "pinyin": "kuài jié",
+    "jyutping": "faai3 zit6"
+  },
+  "款": {
+    "meaning": "section",
+    "pinyin_num": "kuan3",
+    "pinyin": "kuǎn",
+    "jyutping": "fun2"
+  },
+  "来临": {
+    "meaning": "to approach; to come closer",
+    "pinyin_num": "lai2 lin2",
+    "pinyin": "lái lín",
+    "jyutping": "loi4 lam4"
+  },
+  "栏": {
+    "meaning": "fence",
+    "pinyin_num": "lan2",
+    "pinyin": "lán",
+    "jyutping": "laan4"
+  },
+  "兰花": {
+    "meaning": "cymbidium",
+    "pinyin_num": "lan2 hua1",
+    "pinyin": "lán huā",
+    "jyutping": "laan4 faa1"
+  },
+  "狼": {
+    "meaning": "wolf",
+    "pinyin_num": "lang2",
+    "pinyin": "láng",
+    "jyutping": "long4"
+  },
+  "劳动力": {
+    "meaning": "labor force",
+    "pinyin_num": "lao2 dong4 li4",
+    "pinyin": "láo dòng lì",
+    "jyutping": "lou4 dung6 lik6"
+  },
+  "乐于": {
+    "meaning": "willing (to do sth)",
+    "pinyin_num": "le4 yu2",
+    "pinyin": "lè yú",
+    "jyutping": "lok6 jyu1"
+  },
+  "类别": {
+    "meaning": "classification",
+    "pinyin_num": "lei4 bie2",
+    "pinyin": "lèi bié",
+    "jyutping": "leoi6 bit6"
+  },
+  "理科": {
+    "meaning": "the sciences (as opposed to the humanities 文科[wen2 ke1])",
+    "pinyin_num": "li3 ke1",
+    "pinyin": "lǐ kē",
+    "jyutping": "lei5 fo1"
+  },
+  "理念": {
+    "meaning": "idea",
+    "pinyin_num": "li3 nian4",
+    "pinyin": "lǐ niàn",
+    "jyutping": "lei5 nim6"
+  },
+  "理性": {
+    "meaning": "reason",
+    "pinyin_num": "li3 xing4",
+    "pinyin": "lǐ xìng",
+    "jyutping": "lei5 sing3"
+  },
+  "力度": {
+    "meaning": "strength",
+    "pinyin_num": "li4 du4",
+    "pinyin": "lì dù",
+    "jyutping": "lik6 dou6"
+  },
+  "历经": {
+    "meaning": "to experience; to go through",
+    "pinyin_num": "li4 jing1",
+    "pinyin": "lì jīng",
+    "jyutping": "lik6 ging1"
+  },
+  "历年": {
+    "meaning": "calendar year/ over the years",
+    "pinyin_num": "li4 nian2",
+    "pinyin": "lì nián",
+    "jyutping": "lik6 nin4"
+  },
+  "联网": {
+    "meaning": "to connect (or be connected) to a network; to network",
+    "pinyin_num": "lian2 wang3",
+    "pinyin": "lián wǎng",
+    "jyutping": "lyun4 mong5"
+  },
+  "链接": {
+    "meaning": "to link; to catenate",
+    "pinyin_num": "lian4 jie1",
+    "pinyin": "liàn jiē",
+    "jyutping": "lin6 zip3"
+  },
+  "两极": {
+    "meaning": "the two poles",
+    "pinyin_num": "liang3 ji2",
+    "pinyin": "liǎng jí",
+    "jyutping": "loeng5 gik6"
+  },
+  "流程": {
+    "meaning": "course",
+    "pinyin_num": "liu2 cheng2",
+    "pinyin": "liú chéng",
+    "jyutping": "lau4 cing4"
+  },
+  "浏览器": {
+    "meaning": "browser (software)",
+    "pinyin_num": "liu2 lan3 qi4",
+    "pinyin": "liú lǎn qì",
+    "jyutping": "lau4 laam5 hei3"
+  },
+  "流量": {
+    "meaning": "flow rate; throughput of passengers; volume of traffic",
+    "pinyin_num": "liu2 liang4",
+    "pinyin": "liú liàng",
+    "jyutping": "lau4 loeng4"
+  },
+  "流入": {
+    "meaning": "to flow into",
+    "pinyin_num": "liu2 ru4",
+    "pinyin": "liú rù",
+    "jyutping": "lau4 jap6"
+  },
+  "路程": {
+    "meaning": "route",
+    "pinyin_num": "lu4 cheng2",
+    "pinyin": "lù chéng",
+    "jyutping": "lou6 cing4"
+  },
+  "路况": {
+    "meaning": "road condition(s) (e.g. surface, traffic flow etc)",
+    "pinyin_num": "lu4 kuang4",
+    "pinyin": "lù kuàng",
+    "jyutping": "lou6 fong3"
+  },
+  "路面": {
+    "meaning": "road surface",
+    "pinyin_num": "lu4 mian4",
+    "pinyin": "lù miàn",
+    "jyutping": "lou6 min6"
+  },
+  "录用": {
+    "meaning": "to hire (an employee)",
+    "pinyin_num": "lu4 yong4",
+    "pinyin": "lù yòng",
+    "jyutping": "luk6 jung6"
+  },
+  "录制": {
+    "meaning": "to record (video or audio)",
+    "pinyin_num": "lu4 zhi4",
+    "pinyin": "lù zhì",
+    "jyutping": "luk6 zai3"
+  },
+  "旅程": {
+    "meaning": "journey",
+    "pinyin_num": "lu:3 cheng2",
+    "pinyin": "lǔ: chéng",
+    "jyutping": "leoi5 cing4"
+  },
+  "旅途": {
+    "meaning": "journey; trip",
+    "pinyin_num": "lu:3 tu2",
+    "pinyin": "lǔ: tú",
+    "jyutping": "leoi5 tou4"
+  },
+  "落地": {
+    "meaning": "to fall to the ground",
+    "pinyin_num": "luo4 di4",
+    "pinyin": "luò dì",
+    "jyutping": "lok6 dei6"
+  },
+  "密集": {
+    "meaning": "concentrated",
+    "pinyin_num": "mi4 ji2",
+    "pinyin": "mì jí",
+    "jyutping": "mat6 zaap6"
+  },
+  "免": {
+    "meaning": "to excuse sb/ old variant of 絻[wen4]",
+    "pinyin_num": "mian3",
+    "pinyin": "miǎn",
+    "jyutping": "min5"
+  },
+  "免税": {
+    "meaning": "not liable to taxation (of monastery, imperial family etc)",
+    "pinyin_num": "mian3 shui4",
+    "pinyin": "miǎn shuì",
+    "jyutping": "min5 seoi3"
+  },
+  "面部": {
+    "meaning": "face (body part)",
+    "pinyin_num": "mian4 bu4",
+    "pinyin": "miàn bù",
+    "jyutping": "min6 bou6"
+  },
+  "面粉": {
+    "meaning": "flour",
+    "pinyin_num": "mian4 fen3",
+    "pinyin": "miàn fěn",
+    "jyutping": "min6 fan2"
+  },
+  "民俗": {
+    "meaning": "popular custom",
+    "pinyin_num": "min2 su2",
+    "pinyin": "mín sú",
+    "jyutping": "man4 zuk6"
+  },
+  "民宿": {
+    "meaning": "(orthographic borrowing from Japanese 民宿 \"minshuku\") property rented via Airbnb or similar platform; guesthouse; bed-and-breakfast; homestay; pension",
+    "pinyin_num": "min2 su4",
+    "pinyin": "mín sù",
+    "jyutping": "man4 suk1"
+  },
+  "民众": {
+    "meaning": "the populace; the masses; the common people",
+    "pinyin_num": "min2 zhong4",
+    "pinyin": "mín zhòng",
+    "jyutping": "man4 zung3"
+  },
+  "名气": {
+    "meaning": "reputation; fame",
+    "pinyin_num": "ming2 qi5",
+    "pinyin": "míng qi",
+    "jyutping": "ming4 hei3"
+  },
+  "模拟": {
+    "meaning": "imitation",
+    "pinyin_num": "mo2 ni3",
+    "pinyin": "mó nǐ",
+    "jyutping": "mou4 ji5"
+  },
+  "木材": {
+    "meaning": "wood",
+    "pinyin_num": "mu4 cai2",
+    "pinyin": "mù cái",
+    "jyutping": "muk6 coi4"
+  },
+  "难点": {
+    "meaning": "difficulty",
+    "pinyin_num": "nan2 dian3",
+    "pinyin": "nán diǎn",
+    "jyutping": "naan4 dim2"
+  },
+  "南极洲": {
+    "meaning": "Antarctica",
+    "pinyin_num": "Nan2 ji2 zhou1",
+    "pinyin": "Nán jí zhōu",
+    "jyutping": "naam4 gik6 zau1"
+  },
+  "南美洲": {
+    "meaning": "South America",
+    "pinyin_num": "Nan2 mei3 zhou1",
+    "pinyin": "Nán měi zhōu",
+    "jyutping": "naam4 mei5 zau1"
+  },
+  "年终": {
+    "meaning": "end of the year",
+    "pinyin_num": "nian2 zhong1",
+    "pinyin": "nián zhōng",
+    "jyutping": "nin4 zung1"
+  },
+  "念书": {
+    "meaning": "to read; to study",
+    "pinyin_num": "nian4 shu1",
+    "pinyin": "niàn shū",
+    "jyutping": "nim6 syu1"
+  },
+  "农田": {
+    "meaning": "farmland",
+    "pinyin_num": "nong2 tian2",
+    "pinyin": "nóng tián",
+    "jyutping": "nung4 tin4"
+  },
+  "抛": {
+    "meaning": "to throw",
+    "pinyin_num": "pao1",
+    "pinyin": "pāo",
+    "jyutping": "paau1"
+  },
+  "碰撞": {
+    "meaning": "to collide",
+    "pinyin_num": "peng4 zhuang4",
+    "pinyin": "pèng zhuàng",
+    "jyutping": "pung3 zong6"
+  },
+  "漂": {
+    "meaning": "to float/ to bleach/ used in 漂亮[piao4liang5]",
+    "pinyin_num": "piao1",
+    "pinyin": "piāo",
+    "jyutping": "piu1"
+  },
+  "扑灭": {
+    "meaning": "to eradicate",
+    "pinyin_num": "pu1 mie4",
+    "pinyin": "pū miè",
+    "jyutping": "pok3 mit6"
+  },
+  "其间": {
+    "meaning": "in between",
+    "pinyin_num": "qi2 jian1",
+    "pinyin": "qí jiān",
+    "jyutping": "kei4 gaan1"
+  },
+  "棋子": {
+    "meaning": "chess piece",
+    "pinyin_num": "qi2 zi3",
+    "pinyin": "qí zǐ",
+    "jyutping": "kei4 zi2"
+  },
+  "千家万户": {
+    "meaning": "every family (idiom)",
+    "pinyin_num": "qian1 jia1 wan4 hu4",
+    "pinyin": "qiān jiā wàn hù",
+    "jyutping": "cin1 gaa1 maan6 wu6"
+  },
+  "前期": {
+    "meaning": "preceding period",
+    "pinyin_num": "qian2 qi1",
+    "pinyin": "qián qī",
+    "jyutping": "cin4 kei4"
+  },
+  "前者": {
+    "meaning": "the former (i.e. the one mentioned first)",
+    "pinyin_num": "qian2 zhe3",
+    "pinyin": "qián zhě",
+    "jyutping": "cin4 ze2"
+  },
+  "青春期": {
+    "meaning": "puberty",
+    "pinyin_num": "qing1 chun1 qi1",
+    "pinyin": "qīng chūn qī",
+    "jyutping": "cing1 ceon1 kei4"
+  },
+  "清扫": {
+    "meaning": "to tidy up",
+    "pinyin_num": "qing1 sao3",
+    "pinyin": "qīng sǎo",
+    "jyutping": "cing1 sou3"
+  },
+  "求婚": {
+    "meaning": "to propose marriage",
+    "pinyin_num": "qiu2 hun1",
+    "pinyin": "qiú hūn",
+    "jyutping": "kau4 fan1"
+  },
+  "求救": {
+    "meaning": "to seek help (when in distress or having difficulties)",
+    "pinyin_num": "qiu2 jiu4",
+    "pinyin": "qiú jiù",
+    "jyutping": "kau4 gau3"
+  },
+  "求助": {
+    "meaning": "to request help",
+    "pinyin_num": "qiu2 zhu4",
+    "pinyin": "qiú zhù",
+    "jyutping": "kau4 zo6"
+  },
+  "曲": {
+    "meaning": "bent/ tune/ variant of 麴|曲[qu1]/ fermentation starter; leaven (molds, yeasts or bacteria used in fermenting soy products or brewing etc)",
+    "pinyin_num": "qu1",
+    "pinyin": "qū",
+    "jyutping": "kuk1"
+  },
+  "取代": {
+    "meaning": "to replace",
+    "pinyin_num": "qu3 dai4",
+    "pinyin": "qǔ dài",
+    "jyutping": "ceoi2 doi6"
+  },
+  "全程": {
+    "meaning": "the whole distance",
+    "pinyin_num": "quan2 cheng2",
+    "pinyin": "quán chéng",
+    "jyutping": "cyun4 cing4"
+  },
+  "热度": {
+    "meaning": "level of heat",
+    "pinyin_num": "re4 du4",
+    "pinyin": "rè dù",
+    "jyutping": "jit6 dou6"
+  },
+  "热议": {
+    "meaning": "to discuss passionately",
+    "pinyin_num": "re4 yi4",
+    "pinyin": "rè yì",
+    "jyutping": "jit6 ji5"
+  },
+  "人工智能": {
+    "meaning": "artificial intelligence (AI)",
+    "pinyin_num": "ren2 gong1 zhi4 neng2",
+    "pinyin": "rén gōng zhì néng",
+    "jyutping": "jan4 gung1 zi3 nang4"
+  },
+  "人均": {
+    "meaning": "per capita",
+    "pinyin_num": "ren2 jun1",
+    "pinyin": "rén jūn",
+    "jyutping": "jan4 gwan1"
+  },
+  "人山人海": {
+    "meaning": "(idiom) multitude; vast crowd",
+    "pinyin_num": "ren2 shan1 ren2 hai3",
+    "pinyin": "rén shān rén hǎi",
+    "jyutping": "jan4 saan1 jan4 hoi2"
+  },
+  "人行道": {
+    "meaning": "sidewalk",
+    "pinyin_num": "ren2 xing2 dao4",
+    "pinyin": "rén xíng dào",
+    "jyutping": "jan4 hang4 dou6"
+  },
+  "认错": {
+    "meaning": "to admit an error",
+    "pinyin_num": "ren4 cuo4",
+    "pinyin": "rèn cuò",
+    "jyutping": "jing6 co3"
+  },
+  "认知": {
+    "meaning": "cognition",
+    "pinyin_num": "ren4 zhi1",
+    "pinyin": "rèn zhī",
+    "jyutping": "jing6 zi1"
+  },
+  "日后": {
+    "meaning": "sometime",
+    "pinyin_num": "ri4 hou4",
+    "pinyin": "rì hòu",
+    "jyutping": "jat6 hau6"
+  },
+  "日前": {
+    "meaning": "the other day",
+    "pinyin_num": "ri4 qian2",
+    "pinyin": "rì qián",
+    "jyutping": "jat6 cin4"
+  },
+  "容量": {
+    "meaning": "capacity",
+    "pinyin_num": "rong2 liang4",
+    "pinyin": "róng liàng",
+    "jyutping": "jung4 loeng4"
+  },
+  "柔软": {
+    "meaning": "soft",
+    "pinyin_num": "rou2 ruan3",
+    "pinyin": "róu ruǎn",
+    "jyutping": "jau4 jyun5"
+  },
+  "入境": {
+    "meaning": "to enter a country",
+    "pinyin_num": "ru4 jing4",
+    "pinyin": "rù jìng",
+    "jyutping": "jap6 ging2"
+  },
+  "入选": {
+    "meaning": "to be included among those selected for",
+    "pinyin_num": "ru4 xuan3",
+    "pinyin": "rù xuǎn",
+    "jyutping": "jap6 syun2"
+  },
+  "赛事": {
+    "meaning": "competition (e.g. sporting)",
+    "pinyin_num": "sai4 shi4",
+    "pinyin": "sài shì",
+    "jyutping": "coi3 si6"
+  },
+  "扫描": {
+    "meaning": "to scan",
+    "pinyin_num": "sao3 miao2",
+    "pinyin": "sǎo miáo",
+    "jyutping": "sou3 miu4"
+  },
+  "鲨鱼": {
+    "meaning": "shark",
+    "pinyin_num": "sha1 yu2",
+    "pinyin": "shā yú",
+    "jyutping": "saa1 jyu4"
+  },
+  "山顶": {
+    "meaning": "hilltop",
+    "pinyin_num": "shan1 ding3",
+    "pinyin": "shān dǐng",
+    "jyutping": "saan1 ding2"
+  },
+  "上述": {
+    "meaning": "aforementioned",
+    "pinyin_num": "shang4 shu4",
+    "pinyin": "shàng shù",
+    "jyutping": "soeng6 seot6"
+  },
+  "上旬": {
+    "meaning": "first third of a month",
+    "pinyin_num": "shang4 xun2",
+    "pinyin": "shàng xún",
+    "jyutping": "soeng6 ceon4"
+  },
+  "摄像头": {
+    "meaning": "webcam",
+    "pinyin_num": "she4 xiang4 tou2",
+    "pinyin": "shè xiàng tóu",
+    "jyutping": "sip3 zoeng6 tau4"
+  },
+  "身心": {
+    "meaning": "body and mind",
+    "pinyin_num": "shen1 xin1",
+    "pinyin": "shēn xīn",
+    "jyutping": "san1 sam1"
+  },
+  "深夜": {
+    "meaning": "very late at night",
+    "pinyin_num": "shen1 ye4",
+    "pinyin": "shēn yè",
+    "jyutping": "sam1 je6"
+  },
+  "生命力": {
+    "meaning": "vitality",
+    "pinyin_num": "sheng1 ming4 li4",
+    "pinyin": "shēng mìng lì",
+    "jyutping": "sang1 ming6 lik6"
+  },
+  "剩余": {
+    "meaning": "remainder",
+    "pinyin_num": "sheng4 yu2",
+    "pinyin": "shèng yú",
+    "jyutping": "sing6 jyu4"
+  },
+  "诗词": {
+    "meaning": "verse",
+    "pinyin_num": "shi1 ci2",
+    "pinyin": "shī cí",
+    "jyutping": "si1 ci4"
+  },
+  "湿度": {
+    "meaning": "humidity level",
+    "pinyin_num": "shi1 du4",
+    "pinyin": "shī dù",
+    "jyutping": "sap1 dou6"
+  },
+  "实时": {
+    "meaning": "(in) real time",
+    "pinyin_num": "shi2 shi2",
+    "pinyin": "shí shí",
+    "jyutping": "sat6 si4"
+  },
+  "时速": {
+    "meaning": "speed per hour",
+    "pinyin_num": "shi2 su4",
+    "pinyin": "shí sù",
+    "jyutping": "si4 cuk1"
+  },
+  "适度": {
+    "meaning": "moderately",
+    "pinyin_num": "shi4 du4",
+    "pinyin": "shì dù",
+    "jyutping": "sik1 dou6"
+  },
+  "视觉": {
+    "meaning": "sight",
+    "pinyin_num": "shi4 jue2",
+    "pinyin": "shì jué",
+    "jyutping": "si6 gok3"
+  },
+  "手臂": {
+    "meaning": "arm",
+    "pinyin_num": "shou3 bi4",
+    "pinyin": "shǒu bì",
+    "jyutping": "sau2 bei3"
+  },
+  "书画": {
+    "meaning": "painting and calligraphy",
+    "pinyin_num": "shu1 hua4",
+    "pinyin": "shū huà",
+    "jyutping": "syu1 waak6"
+  },
+  "输送": {
+    "meaning": "to transport; to convey; to deliver",
+    "pinyin_num": "shu1 song4",
+    "pinyin": "shū sòng",
+    "jyutping": "syu1 sung3"
+  },
+  "书写": {
+    "meaning": "to write",
+    "pinyin_num": "shu1 xie3",
+    "pinyin": "shū xiě",
+    "jyutping": "syu1 se2"
+  },
+  "数字化": {
+    "meaning": "to digitize",
+    "pinyin_num": "shu4 zi4 hua4",
+    "pinyin": "shù zì huà",
+    "jyutping": "sou3 zi6 faa3"
+  },
+  "水稻": {
+    "meaning": "rice",
+    "pinyin_num": "shui3 dao4",
+    "pinyin": "shuǐ dào",
+    "jyutping": "seoi2 dou6"
+  },
+  "水流": {
+    "meaning": "river",
+    "pinyin_num": "shui3 liu2",
+    "pinyin": "shuǐ liú",
+    "jyutping": "seoi2 lau4"
+  },
+  "水面": {
+    "meaning": "water surface",
+    "pinyin_num": "shui3 mian4",
+    "pinyin": "shuǐ miàn",
+    "jyutping": "seoi2 min6"
+  },
+  "思路": {
+    "meaning": "line of thought; way of thinking",
+    "pinyin_num": "si1 lu4",
+    "pinyin": "sī lù",
+    "jyutping": "si1 lou6"
+  },
+  "搜集": {
+    "meaning": "to gather; to collect",
+    "pinyin_num": "sou1 ji2",
+    "pinyin": "sōu jí",
+    "jyutping": "sau1 zaap6"
+  },
+  "损伤": {
+    "meaning": "to harm",
+    "pinyin_num": "sun3 shang1",
+    "pinyin": "sǔn shāng",
+    "jyutping": "syun2 soeng1"
+  },
+  "台球": {
+    "meaning": "billiards",
+    "pinyin_num": "tai2 qiu2",
+    "pinyin": "tái qiú",
+    "jyutping": "toi4 kau4"
+  },
+  "谈论": {
+    "meaning": "to discuss; to talk about",
+    "pinyin_num": "tan2 lun4",
+    "pinyin": "tán lùn",
+    "jyutping": "taam4 leon6"
+  },
+  "汤圆": {
+    "meaning": "boiled or deep-fried balls of glutinous rice flour, usually eaten during Lantern Festival",
+    "pinyin_num": "tang1 yuan2",
+    "pinyin": "tāng yuán",
+    "jyutping": "tong1 jyun4"
+  },
+  "糖果": {
+    "meaning": "candy",
+    "pinyin_num": "tang2 guo3",
+    "pinyin": "táng guǒ",
+    "jyutping": "tong4 gwo2"
+  },
+  "提取": {
+    "meaning": "to withdraw (money)",
+    "pinyin_num": "ti2 qu3",
+    "pinyin": "tí qǔ",
+    "jyutping": "tai4 ceoi2"
+  },
+  "添加": {
+    "meaning": "to add; to increase",
+    "pinyin_num": "tian1 jia1",
+    "pinyin": "tiān jiā",
+    "jyutping": "tim1 gaa1"
+  },
+  "贴近": {
+    "meaning": "to press close to",
+    "pinyin_num": "tie1 jin4",
+    "pinyin": "tiē jìn",
+    "jyutping": "tip3 gan6"
+  },
+  "听话": {
+    "meaning": "to do what one is told",
+    "pinyin_num": "ting1 hua4",
+    "pinyin": "tīng huà",
+    "jyutping": "ting1 waa6"
+  },
+  "听觉": {
+    "meaning": "sense of hearing",
+    "pinyin_num": "ting1 jue2",
+    "pinyin": "tīng jué",
+    "jyutping": "ting1 gok3"
+  },
+  "通风": {
+    "meaning": "airy",
+    "pinyin_num": "tong1 feng1",
+    "pinyin": "tōng fēng",
+    "jyutping": "tung1 fung1"
+  },
+  "同伴": {
+    "meaning": "companion; comrade; fellow",
+    "pinyin_num": "tong2 ban4",
+    "pinyin": "tóng bàn",
+    "jyutping": "tung4 bun6"
+  },
+  "同类": {
+    "meaning": "similar",
+    "pinyin_num": "tong2 lei4",
+    "pinyin": "tóng lèi",
+    "jyutping": "tung4 leoi6"
+  },
+  "透过": {
+    "meaning": "to pass through",
+    "pinyin_num": "tou4 guo4",
+    "pinyin": "tòu guò",
+    "jyutping": "tau3 gwo3"
+  },
+  "突发": {
+    "meaning": "to occur suddenly",
+    "pinyin_num": "tu1 fa1",
+    "pinyin": "tū fā",
+    "jyutping": "dat6 faat3"
+  },
+  "图表": {
+    "meaning": "chart",
+    "pinyin_num": "tu2 biao3",
+    "pinyin": "tú biǎo",
+    "jyutping": "tou4 biu2"
+  },
+  "图像": {
+    "meaning": "image; picture; graphic",
+    "pinyin_num": "tu2 xiang4",
+    "pinyin": "tú xiàng",
+    "jyutping": "tou4 zoeng6"
+  },
+  "退税": {
+    "meaning": "tax rebate or refund",
+    "pinyin_num": "tui4 shui4",
+    "pinyin": "tuì shuì",
+    "jyutping": "teoi3 seoi3"
+  },
+  "外甥": {
+    "meaning": "sister's son",
+    "pinyin_num": "wai4 sheng1",
+    "pinyin": "wài shēng",
+    "jyutping": "ngoi6 sang1"
+  },
+  "万物": {
+    "meaning": "all things",
+    "pinyin_num": "wan4 wu4",
+    "pinyin": "wàn wù",
+    "jyutping": "maan6 mat6"
+  },
+  "望": {
+    "meaning": "full moon/ 15th day of month (lunar calendar)",
+    "pinyin_num": "wang4",
+    "pinyin": "wàng",
+    "jyutping": "mong6"
+  },
+  "微小": {
+    "meaning": "minute (i.e. extremely small)",
+    "pinyin_num": "wei1 xiao3",
+    "pinyin": "wēi xiǎo",
+    "jyutping": "mei4 siu2"
+  },
+  "围棋": {
+    "meaning": "the game of Go",
+    "pinyin_num": "wei2 qi2",
+    "pinyin": "wéi qí",
+    "jyutping": "wai4 kei4"
+  },
+  "未": {
+    "meaning": "not yet",
+    "pinyin_num": "wei4",
+    "pinyin": "wèi",
+    "jyutping": "mei6"
+  },
+  "未成年人": {
+    "meaning": "minor (i.e. person under 18)",
+    "pinyin_num": "wei4 cheng2 nian2 ren2",
+    "pinyin": "wèi chéng nián rén",
+    "jyutping": "mei6 sing4 nin4 jan4"
+  },
+  "味觉": {
+    "meaning": "sense of taste",
+    "pinyin_num": "wei4 jue2",
+    "pinyin": "wèi jué",
+    "jyutping": "mei6 gok3"
+  },
+  "文档": {
+    "meaning": "(computer) file; document; documentation",
+    "pinyin_num": "wen2 dang4",
+    "pinyin": "wén dàng",
+    "jyutping": "man4 dong2"
+  },
+  "文科": {
+    "meaning": "liberal arts",
+    "pinyin_num": "wen2 ke1",
+    "pinyin": "wén kē",
+    "jyutping": "man4 fo1"
+  },
+  "闻名": {
+    "meaning": "well-known",
+    "pinyin_num": "wen2 ming2",
+    "pinyin": "wén míng",
+    "jyutping": "man4 ming4"
+  },
+  "乌龟": {
+    "meaning": "tortoise",
+    "pinyin_num": "wu1 gui1",
+    "pinyin": "wū guī",
+    "jyutping": "wu1 gwai1"
+  },
+  "物体": {
+    "meaning": "object; body; substance",
+    "pinyin_num": "wu4 ti3",
+    "pinyin": "wù tǐ",
+    "jyutping": "mat6 tai2"
+  },
+  "喜事": {
+    "meaning": "happy occasion",
+    "pinyin_num": "xi3 shi4",
+    "pinyin": "xǐ shì",
+    "jyutping": "hei2 si6"
+  },
+  "洗漱": {
+    "meaning": "to wash the face and rinse the mouth",
+    "pinyin_num": "xi3 shu4",
+    "pinyin": "xǐ shù",
+    "jyutping": "sai2 sau3"
+  },
+  "下功夫": {
+    "meaning": "variant of 下工夫[xia4gong1fu5]",
+    "pinyin_num": "xia4 gong1 fu5",
+    "pinyin": "xià gōng fu",
+    "jyutping": "haa6 gung1 fu1"
+  },
+  "下单": {
+    "meaning": "to place an order; to order",
+    "pinyin_num": "xia4 dan1",
+    "pinyin": "xià dān",
+    "jyutping": "haa6 daan1"
+  },
+  "下线": {
+    "meaning": "to go offline",
+    "pinyin_num": "xia4 xian4",
+    "pinyin": "xià xiàn",
+    "jyutping": "haa6 sin3"
+  },
+  "下旬": {
+    "meaning": "last third of the month",
+    "pinyin_num": "xia4 xun2",
+    "pinyin": "xià xún",
+    "jyutping": "haa6 ceon4"
+  },
+  "限": {
+    "meaning": "to limit",
+    "pinyin_num": "xian4",
+    "pinyin": "xiàn",
+    "jyutping": "haan6"
+  },
+  "现存": {
+    "meaning": "extant",
+    "pinyin_num": "xian4 cun2",
+    "pinyin": "xiàn cún",
+    "jyutping": "jin6 cyun4"
+  },
+  "限度": {
+    "meaning": "limitation",
+    "pinyin_num": "xian4 du4",
+    "pinyin": "xiàn dù",
+    "jyutping": "haan6 dou6"
+  },
+  "现货": {
+    "meaning": "merchandise or commodities available immediately after sale",
+    "pinyin_num": "xian4 huo4",
+    "pinyin": "xiàn huò",
+    "jyutping": "jin6 fo3"
+  },
+  "限于": {
+    "meaning": "to be limited to",
+    "pinyin_num": "xian4 yu2",
+    "pinyin": "xiàn yú",
+    "jyutping": "haan6 jyu1"
+  },
+  "相传": {
+    "meaning": "to pass on",
+    "pinyin_num": "xiang1 chuan2",
+    "pinyin": "xiāng chuán",
+    "jyutping": "soeng1 cyun4"
+  },
+  "相连": {
+    "meaning": "to link",
+    "pinyin_num": "xiang1 lian2",
+    "pinyin": "xiāng lián",
+    "jyutping": "soeng1 lin4"
+  },
+  "香水": {
+    "meaning": "perfume",
+    "pinyin_num": "xiang1 shui3",
+    "pinyin": "xiāng shuǐ",
+    "jyutping": "hoeng1 seoi2"
+  },
+  "心爱": {
+    "meaning": "beloved",
+    "pinyin_num": "xin1 ai4",
+    "pinyin": "xīn ài",
+    "jyutping": "sam1 oi3"
+  },
+  "心底": {
+    "meaning": "bottom of one's heart",
+    "pinyin_num": "xin1 di3",
+    "pinyin": "xīn dǐ",
+    "jyutping": "sam1 dai2"
+  },
+  "新款": {
+    "meaning": "new style",
+    "pinyin_num": "xin1 kuan3",
+    "pinyin": "xīn kuǎn",
+    "jyutping": "san1 fun2"
+  },
+  "心目": {
+    "meaning": "mind",
+    "pinyin_num": "xin1 mu4",
+    "pinyin": "xīn mù",
+    "jyutping": "sam1 muk6"
+  },
+  "兴起": {
+    "meaning": "to rise",
+    "pinyin_num": "xing1 qi3",
+    "pinyin": "xīng qǐ",
+    "jyutping": "hing1 hei2"
+  },
+  "性价比": {
+    "meaning": "cost-performance ratio",
+    "pinyin_num": "xing4 jia4 bi3",
+    "pinyin": "xìng jià bǐ",
+    "jyutping": "sing3 gaa3 bei2"
+  },
+  "修订": {
+    "meaning": "to revise",
+    "pinyin_num": "xiu1 ding4",
+    "pinyin": "xiū dìng",
+    "jyutping": "sau1 ding3"
+  },
+  "袖子": {
+    "meaning": "sleeve",
+    "pinyin_num": "xiu4 zi5",
+    "pinyin": "xiù zi",
+    "jyutping": "zau6 zi2"
+  },
+  "血型": {
+    "meaning": "blood group",
+    "pinyin_num": "xue4 xing2",
+    "pinyin": "xuè xíng",
+    "jyutping": "hyut3 jing4"
+  },
+  "淹": {
+    "meaning": "to flood",
+    "pinyin_num": "yan1",
+    "pinyin": "yān",
+    "jyutping": "jim1"
+  },
+  "研讨": {
+    "meaning": "discussion",
+    "pinyin_num": "yan2 tao3",
+    "pinyin": "yán tǎo",
+    "jyutping": "jin4 tou2"
+  },
+  "炎症": {
+    "meaning": "inflammation",
+    "pinyin_num": "yan2 zheng4",
+    "pinyin": "yán zhèng",
+    "jyutping": "jim4 zing3"
+  },
+  "养老院": {
+    "meaning": "nursing home",
+    "pinyin_num": "yang3 lao3 yuan4",
+    "pinyin": "yǎng lǎo yuàn",
+    "jyutping": "joeng5 lou5 jyun2"
+  },
+  "野外": {
+    "meaning": "countryside",
+    "pinyin_num": "ye3 wai4",
+    "pinyin": "yě wài",
+    "jyutping": "je5 ngoi6"
+  },
+  "业": {
+    "meaning": "line of business",
+    "pinyin_num": "ye4",
+    "pinyin": "yè",
+    "jyutping": "jip6"
+  },
+  "衣食住行": {
+    "meaning": "lit. clothing, food, housing and transportation (idiom)",
+    "pinyin_num": "yi1 shi2 zhu4 xing2",
+    "pinyin": "yī shí zhù xíng",
+    "jyutping": "ji1 sik6 zyu6 hang4"
+  },
+  "一一": {
+    "meaning": "one by one; one after another",
+    "pinyin_num": "yi1 yi1",
+    "pinyin": "yī yī",
+    "jyutping": "jat1 jat1"
+  },
+  "姨": {
+    "meaning": "mother's sister",
+    "pinyin_num": "yi2",
+    "pinyin": "yí",
+    "jyutping": "ji4"
+  },
+  "一系列": {
+    "meaning": "a series of",
+    "pinyin_num": "yi1 xi4 lie4",
+    "pinyin": "yī xì liè",
+    "jyutping": "jat1 hai6 lit6"
+  },
+  "一阵": {
+    "meaning": "a burst",
+    "pinyin_num": "yi1 zhen4",
+    "pinyin": "yī zhèn",
+    "jyutping": "jat1 zan6"
+  },
+  "遗址": {
+    "meaning": "ruins",
+    "pinyin_num": "yi2 zhi3",
+    "pinyin": "yí zhǐ",
+    "jyutping": "wai4 zi2"
+  },
+  "益处": {
+    "meaning": "benefit",
+    "pinyin_num": "yi4 chu5",
+    "pinyin": "yì chu",
+    "jyutping": "jik1 cyu5"
+  },
+  "易于": {
+    "meaning": "very likely",
+    "pinyin_num": "yi4 yu2",
+    "pinyin": "yì yú",
+    "jyutping": "ji6 jyu1"
+  },
+  "抑制": {
+    "meaning": "to inhibit",
+    "pinyin_num": "yi4 zhi4",
+    "pinyin": "yì zhì",
+    "jyutping": "jik1 zai3"
+  },
+  "引发": {
+    "meaning": "to lead to",
+    "pinyin_num": "yin3 fa1",
+    "pinyin": "yǐn fā",
+    "jyutping": "jan5 faat3"
+  },
+  "引入": {
+    "meaning": "to draw into",
+    "pinyin_num": "yin3 ru4",
+    "pinyin": "yǐn rù",
+    "jyutping": "jan5 jap6"
+  },
+  "饮用水": {
+    "meaning": "drinking water; potable water",
+    "pinyin_num": "yin3 yong4 shui3",
+    "pinyin": "yǐn yòng shuǐ",
+    "jyutping": "jam2 jung6 seoi2"
+  },
+  "用餐": {
+    "meaning": "to eat a meal",
+    "pinyin_num": "yong4 can1",
+    "pinyin": "yòng cān",
+    "jyutping": "jung6 caan1"
+  },
+  "用人": {
+    "meaning": "servant",
+    "pinyin_num": "yong4 ren2",
+    "pinyin": "yòng rén",
+    "jyutping": "jung6 jan4"
+  },
+  "优化": {
+    "meaning": "to optimize",
+    "pinyin_num": "you1 hua4",
+    "pinyin": "yōu huà",
+    "jyutping": "jau1 faa3"
+  },
+  "由来": {
+    "meaning": "origin",
+    "pinyin_num": "you2 lai2",
+    "pinyin": "yóu lái",
+    "jyutping": "jau4 loi4"
+  },
+  "有机": {
+    "meaning": "organic",
+    "pinyin_num": "you3 ji1",
+    "pinyin": "yǒu jī",
+    "jyutping": "jau5 gei1"
+  },
+  "有劲": {
+    "meaning": "vigorous; energetic",
+    "pinyin_num": "you3 jin4",
+    "pinyin": "yǒu jìn",
+    "jyutping": "jau5 ging6"
+  },
+  "有序": {
+    "meaning": "regular",
+    "pinyin_num": "you3 xu4",
+    "pinyin": "yǒu xù",
+    "jyutping": "jau5 zeoi6"
+  },
+  "余额": {
+    "meaning": "balance (of an account, bill etc)",
+    "pinyin_num": "yu2 e2",
+    "pinyin": "yú é",
+    "jyutping": "jyu4 ngaak6"
+  },
+  "预定": {
+    "meaning": "to schedule in advance",
+    "pinyin_num": "yu4 ding4",
+    "pinyin": "yù dìng",
+    "jyutping": "jyu6 ding6"
+  },
+  "浴室": {
+    "meaning": "bathroom; shower room (CL:間|间[jian1])",
+    "pinyin_num": "yu4 shi4",
+    "pinyin": "yù shì",
+    "jyutping": "juk6 sat1"
+  },
+  "原本": {
+    "meaning": "originally",
+    "pinyin_num": "yuan2 ben3",
+    "pinyin": "yuán běn",
+    "jyutping": "jyun4 bun2"
+  },
+  "原材料": {
+    "meaning": "raw and semifinished materials",
+    "pinyin_num": "yuan2 cai2 liao4",
+    "pinyin": "yuán cái liào",
+    "jyutping": "jyun4 coi4 liu6"
+  },
+  "元宵": {
+    "meaning": "Lantern Festival",
+    "pinyin_num": "yuan2 xiao1",
+    "pinyin": "yuán xiāo",
+    "jyutping": "jyun4 siu1"
+  },
+  "源于": {
+    "meaning": "has its origins in",
+    "pinyin_num": "yuan2 yu2",
+    "pinyin": "yuán yú",
+    "jyutping": "jyun4 jyu1"
+  },
+  "远程": {
+    "meaning": "remote",
+    "pinyin_num": "yuan3 cheng2",
+    "pinyin": "yuǎn chéng",
+    "jyutping": "jyun5 cing4"
+  },
+  "月光": {
+    "meaning": "moonlight",
+    "pinyin_num": "yue4 guang1",
+    "pinyin": "yuè guāng",
+    "jyutping": "jyut6 gwong1"
+  },
+  "运送": {
+    "meaning": "to transport",
+    "pinyin_num": "yun4 song4",
+    "pinyin": "yùn sòng",
+    "jyutping": "wan6 sung3"
+  },
+  "运营": {
+    "meaning": "to be in operation",
+    "pinyin_num": "yun4 ying2",
+    "pinyin": "yùn yíng",
+    "jyutping": "wan6 jing4"
+  },
+  "赞同": {
+    "meaning": "variant of 贊同|赞同[zan4tong2]/ to approve of; to agree with (an opinion, action etc); to endorse",
+    "pinyin_num": "zan4 tong2",
+    "pinyin": "zàn tóng",
+    "jyutping": "zaan3 tung4"
+  },
+  "噪声": {
+    "meaning": "noise",
+    "pinyin_num": "zao4 sheng1",
+    "pinyin": "zào shēng",
+    "jyutping": "cou3 sing1"
+  },
+  "粘": {
+    "meaning": "variant of 黏[nian2]/ to glue; to paste",
+    "pinyin_num": "nian2",
+    "pinyin": "nián",
+    "jyutping": "zim1"
+  },
+  "占比": {
+    "meaning": "proportion; percentage",
+    "pinyin_num": "zhan4 bi3",
+    "pinyin": "zhàn bǐ",
+    "jyutping": "zim1 bei2"
+  },
+  "账单": {
+    "meaning": "bill",
+    "pinyin_num": "zhang4 dan1",
+    "pinyin": "zhàng dān",
+    "jyutping": "zoeng3 daan1"
+  },
+  "照明": {
+    "meaning": "lighting",
+    "pinyin_num": "zhao4 ming2",
+    "pinyin": "zhào míng",
+    "jyutping": "ziu3 ming4"
+  },
+  "阵雨": {
+    "meaning": "shower (rain)",
+    "pinyin_num": "zhen4 yu3",
+    "pinyin": "zhèn yǔ",
+    "jyutping": "zan6 jyu5"
+  },
+  "争吵": {
+    "meaning": "to quarrel",
+    "pinyin_num": "zheng1 chao3",
+    "pinyin": "zhēng chǎo",
+    "jyutping": "zang1 caau2"
+  },
+  "正面": {
+    "meaning": "front",
+    "pinyin_num": "zheng4 mian4",
+    "pinyin": "zhèng miàn",
+    "jyutping": "zing3 min6"
+  },
+  "之所以": {
+    "meaning": "(after a noun N and before a predicate P) the reason why N P",
+    "pinyin_num": "zhi1 suo3 yi3",
+    "pinyin": "zhī suǒ yǐ",
+    "jyutping": "zi1 so2 ji5"
+  },
+  "职员": {
+    "meaning": "office worker",
+    "pinyin_num": "zhi2 yuan2",
+    "pinyin": "zhí yuán",
+    "jyutping": "zik1 jyun4"
+  },
+  "制": {
+    "meaning": "system/ to manufacture",
+    "pinyin_num": "zhi4",
+    "pinyin": "zhì",
+    "jyutping": "zai3"
+  },
+  "至关重要": {
+    "meaning": "extremely important",
+    "pinyin_num": "zhi4 guan1 zhong4 yao4",
+    "pinyin": "zhì guān zhòng yào",
+    "jyutping": "zi3 gwaan1 cung5 jiu3"
+  },
+  "制品": {
+    "meaning": "products",
+    "pinyin_num": "zhi4 pin3",
+    "pinyin": "zhì pǐn",
+    "jyutping": "zai3 ban2"
+  },
+  "质疑": {
+    "meaning": "to call into question",
+    "pinyin_num": "zhi4 yi2",
+    "pinyin": "zhì yí",
+    "jyutping": "zat1 ji4"
+  },
+  "种地": {
+    "meaning": "to farm; to work the land",
+    "pinyin_num": "zhong4 di4",
+    "pinyin": "zhòng dì",
+    "jyutping": "zung2 dei6"
+  },
+  "众人": {
+    "meaning": "everyone",
+    "pinyin_num": "zhong4 ren2",
+    "pinyin": "zhòng rén",
+    "jyutping": "zung3 jan4"
+  },
+  "中暑": {
+    "meaning": "to suffer heat exhaustion",
+    "pinyin_num": "zhong4 shu3",
+    "pinyin": "zhòng shǔ",
+    "jyutping": "zung1 syu2"
+  },
+  "诸多": {
+    "meaning": "(used for abstract things) a good deal, a lot of",
+    "pinyin_num": "zhu1 duo1",
+    "pinyin": "zhū duō",
+    "jyutping": "zyu1 do1"
+  },
+  "主播": {
+    "meaning": "(news) anchor; (program) host; (Internet) streamer",
+    "pinyin_num": "zhu3 bo1",
+    "pinyin": "zhǔ bō",
+    "jyutping": "zyu2 bo3"
+  },
+  "主演": {
+    "meaning": "to play the leading role; to star",
+    "pinyin_num": "zhu3 yan3",
+    "pinyin": "zhǔ yǎn",
+    "jyutping": "zyu2 jin2"
+  },
+  "专科": {
+    "meaning": "specialized subject",
+    "pinyin_num": "zhuan1 ke1",
+    "pinyin": "zhuān kē",
+    "jyutping": "zyun1 fo1"
+  },
+  "专注": {
+    "meaning": "to focus; to concentrate; to give one's full attention",
+    "pinyin_num": "zhuan1 zhu4",
+    "pinyin": "zhuān zhù",
+    "jyutping": "zyun1 zyu3"
+  },
+  "转交": {
+    "meaning": "to pass on to sb",
+    "pinyin_num": "zhuan3 jiao1",
+    "pinyin": "zhuǎn jiāo",
+    "jyutping": "zyun2 gaau1"
+  },
+  "自律": {
+    "meaning": "self-discipline",
+    "pinyin_num": "zi4 lu:4",
+    "pinyin": "zì lù:",
+    "jyutping": "zi6 leot6"
+  },
+  "自助": {
+    "meaning": "self-service",
+    "pinyin_num": "zi4 zhu4",
+    "pinyin": "zì zhù",
+    "jyutping": "zi6 zo6"
+  },
+  "总计": {
+    "meaning": "(grand) total",
+    "pinyin_num": "zong3 ji4",
+    "pinyin": "zǒng jì",
+    "jyutping": "zung2 gai3"
+  },
+  "粽子": {
+    "meaning": "glutinous rice and choice of filling wrapped in leaves and steamed or boiled",
+    "pinyin_num": "zong4 zi5",
+    "pinyin": "zòng zi",
+    "jyutping": "zung2 zi2"
+  },
+  "阻挡": {
+    "meaning": "to stop",
+    "pinyin_num": "zu3 dang3",
+    "pinyin": "zǔ dǎng",
+    "jyutping": "zo2 dong2"
+  },
+  "抬頭": {
+    "meaning": "look up; gain ground; raise one’s head",
+    "pinyin_num": "tai2 tou2",
+    "pinyin": "tái tóu",
+    "jyutping": "toi4 tau4"
+  },
+  "薰陶": {
+    "meaning": "to influence (positively)",
+    "pinyin_num": "xun1 tao2",
+    "pinyin": "xūn táo",
+    "jyutping": "fan1 tou4"
+  },
+  "專著": {
+    "meaning": "Monograph",
+    "pinyin_num": "zhuan1 zhu4",
+    "pinyin": "zhuān zhù",
+    "jyutping": "zyun1 zyu3"
   }
 }
